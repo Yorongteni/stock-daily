@@ -49,7 +49,7 @@
   },
   {
    "slot": "2026-11-29 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PEPEUSDT",
@@ -63,7 +63,30 @@
    "sl_pct": 1.87,
    "pick_entry": 3.3062e-06,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 58536.9
+   "btc_price": 58536.9,
+   "exit": 3.35e-06,
+   "exit_time": "2026-11-29T11:30:00Z",
+   "held_h": 1.2,
+   "pnl_usdt": -3.56,
+   "roe": -5.93
+  },
+  {
+   "slot": "2026-11-30 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "WLDUSDT",
+   "name": "월드코인",
+   "side": "LONG",
+   "entry": 0.2446,
+   "entry_time": "2026-11-29T19:13:56Z",
+   "tp": 0.25321762,
+   "sl": 0.23999058,
+   "tp_pct": 3.52,
+   "sl_pct": 1.88,
+   "pick_entry": 0.2441,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 60589.9
   }
  ]
 }
