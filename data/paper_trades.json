@@ -3,7 +3,7 @@
  "trades": [
   {
    "slot": "2026-11-29 03시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "FILUSDT",
@@ -17,7 +17,30 @@
    "sl_pct": 1.45,
    "pick_entry": 0.5049,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 59293.4
+   "btc_price": 59293.4,
+   "exit": 0.5110841,
+   "exit_time": "2026-11-28T22:15:00Z",
+   "held_h": 1.3,
+   "pnl_usdt": -2.8,
+   "roe": -4.67
+  },
+  {
+   "slot": "2026-11-29 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "LINKUSDT",
+   "name": "체인링크",
+   "side": "LONG",
+   "entry": 9.027,
+   "entry_time": "2026-11-29T02:02:38Z",
+   "tp": 9.19688708,
+   "sl": 8.97603388,
+   "tp_pct": 1.88,
+   "sl_pct": 0.56,
+   "pick_entry": 9.033,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 59247.3
   }
  ]
 }
