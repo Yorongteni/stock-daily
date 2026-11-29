@@ -688,6 +688,37 @@
     "reviewed_at": "2026-11-28T00:25:47Z",
     "date": "2026-11-28"
    }
+  },
+  {
+   "id": "2026-11-30-HYPEUSDT-real",
+   "symbol": "HYPEUSDT",
+   "name": "하이퍼리퀴드",
+   "direction": "LONG",
+   "source": "manual",
+   "engine": "try_C",
+   "grade": "C",
+   "pick_time": "2026-11-29T17:22:00Z",
+   "limit": 65.302,
+   "entry": 65.302,
+   "entry_time": "2026-11-29T20:19:58Z",
+   "tp": 67.616,
+   "sl": 63.907,
+   "sl0": null,
+   "qty": 3.0,
+   "margin": 65.3,
+   "leverage": 3,
+   "be_moved": false,
+   "exit": 63.908,
+   "exit_time": "2026-11-29T21:42:53Z",
+   "result": "LOSS",
+   "result_ko": "손절",
+   "roe": -6.59,
+   "pnl_usdt": -4.3055,
+   "pnl_krw": -5780,
+   "fx": 1342.5,
+   "fees_usdt": 0.1235,
+   "funding_usdt": 0.0,
+   "reason": "실제 매매 (바이비트) — 시험 원픽 C(비트 단기 반등 + 상관 0.75 가장 강한 코인) 하이퍼리퀴드 롱. 원픽 유효 시각 02:52 KST 가 지난 05:19 에 지정가가 체결(주문 취소 안 함) → 1시간 22분 뒤 SL 63.907 근처 63.908 손절. 비트코인 4시간 하락 추세와 반대 방향 롱, 롱숏 비율 3.07 롱 쏠림 구간"
   }
  ],
  "last_events": {
