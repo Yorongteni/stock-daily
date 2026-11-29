@@ -1988,5 +1988,87 @@
     "built_at": "2026-11-27 21:13"
    }
   }
+ },
+ "2026-11-30": {
+  "kospi": 4.34,
+  "sp500": 1.6,
+  "headline": "증안펀드·엔비디아 청문회 앞둔 반등 숨 고르기",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 20,
+   "us_equity": 30,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "064350.KS",
+    "NVDA",
+    "GOOGL",
+    "PYPL"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "277810.KQ",
+    "PANW",
+    "003670.KS",
+    "TSLA",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "현대로템",
+    "엔비디아",
+    "알파벳",
+    "페이팔"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "레인보우로보틱스",
+    "팔로알토네트웍스",
+    "포스코퓨처엠",
+    "테슬라",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 19.1,
+    "pb_median": 2.2,
+    "earnings_yield": 5.23,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 24.19,
+    "pb_median": 6.26,
+    "earnings_yield": 4.13,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "증안펀드·엔비디아 청문회 앞둔 반등 숨 고르기",
+    "built_at": "2026-11-30 06:13"
+   }
+  }
  }
 }
