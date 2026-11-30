@@ -1990,16 +1990,16 @@
   }
  },
  "2026-11-30": {
-  "kospi": 4.34,
+  "kospi": 5.0,
   "sp500": 1.6,
-  "headline": "증안펀드·엔비디아 청문회 앞둔 반등 숨 고르기",
+  "headline": "외국인 2.9조 복귀, 금리 인상·황 청문회 앞 관망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 20,
-   "us_equity": 30,
+   "kr_equity": 22,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 20,
-   "krw_cash_bonds": 15,
+   "usd_cash": 17,
+   "krw_cash_bonds": 18,
    "alternatives": 5
   },
   "lists": {
@@ -2050,9 +2050,9 @@
   },
   "valuation": {
    "kr": {
-    "pe_median": 19.1,
-    "pb_median": 2.2,
-    "earnings_yield": 5.23,
+    "pe_median": 20.39,
+    "pb_median": 2.4,
+    "earnings_yield": 4.9,
     "n": 55
    },
    "us": {
@@ -2068,6 +2068,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "증안펀드·엔비디아 청문회 앞둔 반등 숨 고르기",
     "built_at": "2026-11-30 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "외국인 2.9조 복귀, 금리 인상·황 청문회 앞 관망",
+    "built_at": "2026-11-30 21:14"
    }
   }
  }
