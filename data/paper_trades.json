@@ -72,7 +72,7 @@
   },
   {
    "slot": "2026-11-30 03시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "WLDUSDT",
@@ -86,7 +86,30 @@
    "sl_pct": 1.88,
    "pick_entry": 0.2441,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 60589.9
+   "btc_price": 60589.9,
+   "exit": 0.23999058,
+   "exit_time": "2026-11-29T21:00:00Z",
+   "held_h": 1.8,
+   "pnl_usdt": -3.59,
+   "roe": -5.98
+  },
+  {
+   "slot": "2026-11-30 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "PEPEUSDT",
+   "name": "페페",
+   "side": "SHORT",
+   "entry": 3.5241e-06,
+   "entry_time": "2026-11-30T01:55:42Z",
+   "tp": 3.4e-06,
+   "sl": 3.58e-06,
+   "tp_pct": 3.41,
+   "sl_pct": 1.71,
+   "pick_entry": 3.5046e-06,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 59974.2
   }
  ]
 }

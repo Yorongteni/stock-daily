@@ -2941,6 +2941,64 @@
     "chg4h": 1.1846212917981234,
     "above_ema20_4h": true
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "PEPEUSDT|SHORT|3.5046e-06|3.385e-06|3.5644e-06",
+   "symbol": "PEPEUSDT",
+   "name": "페페",
+   "side": "SHORT",
+   "picked_at": "2026-11-30T01:55:02Z",
+   "valid_until": "2026-11-30T02:25:02Z",
+   "hold_hours": 24,
+   "entry": 3.5046e-06,
+   "tp": 3.385e-06,
+   "sl": 3.5644e-06,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 1.226,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 3.4998e-06,
+    "chg24": 3.590350747373108,
+    "chg4h": -0.09135027119612005,
+    "rsi1h": 58.600964291779725,
+    "dist1h": 1.5600454881315118,
+    "oi_chg24": -7.640587054594605,
+    "vol_ratio": 0.828488959827039,
+    "funding": -0.00236851055522,
+    "range24": 8.489056517515289,
+    "hi24": 3.5481e-06,
+    "lo24": 3.251e-06
+   },
+   "btc": {
+    "rsi4h": 49.865301739633765,
+    "chg24": 1.6183651168171593,
+    "above_ema20_4h": true
+   },
+   "bias": -1.0,
+   "engine": "try_B",
+   "cancel_level": 3.5481e-06,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 59974.2,
+    "chg24": 1.6183651168171593,
+    "oi_chg24": -2.7020782814832223,
+    "oi_chg4h": 0.7858517972619161,
+    "funding": 0.00385161226121,
+    "ls_ratio": 3.12,
+    "trend4": -1,
+    "covering": true,
+    "above_ema20_1h": true,
+    "chg4h": -0.07506896545997677,
+    "above_ema20_4h": true
+   },
    "status": "pending"
   }
  ]
