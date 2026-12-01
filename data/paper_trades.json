@@ -141,7 +141,7 @@
   },
   {
    "slot": "2026-12-01 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "BNBUSDT",
@@ -155,7 +155,30 @@
    "sl_pct": 1.11,
    "pick_entry": 554.12,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 59351.5
+   "btc_price": 59351.5,
+   "exit": 559.52153757,
+   "exit_time": "2026-12-01T02:15:00Z",
+   "held_h": 0.3,
+   "pnl_usdt": -2.2,
+   "roe": -3.67
+  },
+  {
+   "slot": "2026-12-02 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ARBUSDT",
+   "name": "아비트럼",
+   "side": "LONG",
+   "entry": 0.11997,
+   "entry_time": "2026-12-01T19:10:53Z",
+   "tp": 0.12421743,
+   "sl": 0.1174556,
+   "tp_pct": 3.54,
+   "sl_pct": 2.1,
+   "pick_entry": 0.11976,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 60775.2
   }
  ]
 }
