@@ -118,7 +118,7 @@
   },
   {
    "slot": "2026-11-30 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "ARBUSDT",
@@ -132,7 +132,30 @@
    "sl_pct": 2.11,
    "pick_entry": 0.1093,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 59655.9
+   "btc_price": 59655.9,
+   "exit": 0.11135472,
+   "exit_time": "2026-11-30T22:00:00Z",
+   "held_h": 10.5,
+   "pnl_usdt": -4.0,
+   "roe": -6.67
+  },
+  {
+   "slot": "2026-12-01 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "BNBUSDT",
+   "name": "BNB",
+   "side": "SHORT",
+   "entry": 553.36,
+   "entry_time": "2026-12-01T01:54:22Z",
+   "tp": 541.04691114,
+   "sl": 559.52153757,
+   "tp_pct": 2.23,
+   "sl_pct": 1.11,
+   "pick_entry": 554.12,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 59351.5
   }
  ]
 }
