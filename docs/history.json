@@ -2078,16 +2078,16 @@
   }
  },
  "2026-12-01": {
-  "kospi": 6.21,
+  "kospi": 1.44,
   "sp500": 0.65,
-  "headline": "코스피 6% 급등 뒤 숨 고르기, 금리인상 앞 관망",
+  "headline": "반도체 수출 신기록, 밤엔 고용·금리 경계",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 22,
    "us_equity": 30,
-   "gold_commodities": 8,
-   "usd_cash": 17,
-   "krw_cash_bonds": 18,
+   "gold_commodities": 10,
+   "usd_cash": 18,
+   "krw_cash_bonds": 15,
    "alternatives": 5
   },
   "lists": {
@@ -2109,8 +2109,8 @@
     "277810.KQ",
     "CRWD",
     "003670.KS",
-    "TSLA",
-    "V"
+    "V",
+    "TSLA"
    ]
   },
   "names": {
@@ -2132,21 +2132,21 @@
     "레인보우로보틱스",
     "크라우드스트라이크",
     "포스코퓨처엠",
-    "테슬라",
-    "비자"
+    "비자",
+    "테슬라"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 19.1,
-    "pb_median": 2.2,
-    "earnings_yield": 5.23,
+    "pe_median": 21.41,
+    "pb_median": 2.37,
+    "earnings_yield": 4.67,
     "n": 55
    },
    "us": {
-    "pe_median": 24.19,
+    "pe_median": 24.18,
     "pb_median": 6.1,
-    "earnings_yield": 4.13,
+    "earnings_yield": 4.14,
     "n": 90
    }
   },
@@ -2156,6 +2156,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "코스피 6% 급등 뒤 숨 고르기, 금리인상 앞 관망",
     "built_at": "2026-12-01 06:12"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "반도체 수출 신기록, 밤엔 고용·금리 경계",
+    "built_at": "2026-12-01 21:13"
    }
   }
  }
