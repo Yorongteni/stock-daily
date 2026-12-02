@@ -2168,21 +2168,21 @@
  "2026-12-02": {
   "kospi": 1.21,
   "sp500": 0.81,
-  "headline": "증안펀드·반도체 수출에 5,300 재도전, 금리 5%는 변수",
+  "headline": "나이트 브리핑 · 오늘의 자세: 관망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 22,
-   "us_equity": 28,
+   "kr_equity": 25,
+   "us_equity": 30,
    "gold_commodities": 10,
-   "usd_cash": 18,
-   "krw_cash_bonds": 17,
+   "usd_cash": 15,
+   "krw_cash_bonds": 15,
    "alternatives": 5
   },
   "lists": {
    "value": [
     "SMCI",
-    "064350.KS",
     "NVDA",
+    "064350.KS",
     "GOOGL",
     "CMCSA"
    ],
@@ -2196,16 +2196,16 @@
    "overvalued": [
     "277810.KQ",
     "PANW",
-    "003670.KS",
     "TSLA",
+    "003670.KS",
     "141080.KQ"
    ]
   },
   "names": {
    "value": [
     "슈퍼마이크로",
-    "현대로템",
     "엔비디아",
+    "현대로템",
     "알파벳",
     "컴캐스트"
    ],
@@ -2219,20 +2219,20 @@
    "overvalued": [
     "레인보우로보틱스",
     "팔로알토네트웍스",
-    "포스코퓨처엠",
     "테슬라",
+    "포스코퓨처엠",
     "리가켐바이오"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 20.39,
+    "pe_median": 21.57,
     "pb_median": 2.4,
-    "earnings_yield": 4.9,
+    "earnings_yield": 4.64,
     "n": 55
    },
    "us": {
-    "pe_median": 24.59,
+    "pe_median": 24.6,
     "pb_median": 6.09,
     "earnings_yield": 4.07,
     "n": 90
@@ -2244,6 +2244,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "증안펀드·반도체 수출에 5,300 재도전, 금리 5%는 변수",
     "built_at": "2026-12-02 06:14"
+   },
+   "pm": {
+    "ai": false,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "나이트 브리핑 · 오늘의 자세: 관망",
+    "built_at": "2026-12-02 20:22"
    }
   }
  }
