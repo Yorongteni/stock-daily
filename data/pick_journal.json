@@ -3183,6 +3183,64 @@
     "chg4h": -0.5292582197142082,
     "above_ema20_4h": true
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "FILUSDT|SHORT|0.5311|0.5123|0.5436",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "SHORT",
+   "picked_at": "2026-12-02T15:38:11Z",
+   "valid_until": "2026-12-02T16:08:11Z",
+   "hold_hours": 24,
+   "entry": 0.5311,
+   "tp": 0.5123,
+   "sl": 0.5436,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.319,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.5375,
+    "chg24": 2.1863117870722277,
+    "chg4h": 3.7244307217290498,
+    "rsi1h": 63.970746370173664,
+    "dist1h": 2.369376897898934,
+    "oi_chg24": 4.8717025553543625,
+    "vol_ratio": 4.744025118033018,
+    "funding": 0.00395540709051,
+    "range24": 5.841860465116276,
+    "hi24": 0.5433,
+    "lo24": 0.5119
+   },
+   "btc": {
+    "rsi4h": 49.75896635002455,
+    "chg24": -2.4325899919104756,
+    "above_ema20_4h": false
+   },
+   "bias": -2.0,
+   "engine": "try_B",
+   "cancel_level": 0.5328,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 59400.1,
+    "chg24": -2.4325899919104756,
+    "oi_chg24": -1.7861380756667988,
+    "oi_chg4h": 0.7461845395991595,
+    "funding": 0.00740837081567,
+    "ls_ratio": 2.9,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.07111290011488336,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]

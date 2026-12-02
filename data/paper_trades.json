@@ -164,7 +164,7 @@
   },
   {
    "slot": "2026-12-02 03시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "ARBUSDT",
@@ -178,7 +178,30 @@
    "sl_pct": 2.1,
    "pick_entry": 0.11976,
    "btc_label": "4시간 엇갈림 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 60775.2
+   "btc_price": 60775.2,
+   "exit": 0.1174556,
+   "exit_time": "2026-12-01T22:15:00Z",
+   "held_h": 3.1,
+   "pnl_usdt": -3.97,
+   "roe": -6.62
+  },
+  {
+   "slot": "2026-12-03 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "SHORT",
+   "entry": 0.5291,
+   "entry_time": "2026-12-02T15:38:48Z",
+   "tp": 0.5103708,
+   "sl": 0.54155293,
+   "tp_pct": 3.54,
+   "sl_pct": 2.35,
+   "pick_entry": 0.5311,
+   "btc_label": "4시간 하락 · 1시간 파동 상승 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 59400.1
   }
  ]
 }
