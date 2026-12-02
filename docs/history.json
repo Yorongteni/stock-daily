@@ -2252,5 +2252,87 @@
     "built_at": "2026-12-02 21:10"
    }
   }
+ },
+ "2026-12-03": {
+  "kospi": 1.22,
+  "sp500": -0.04,
+  "headline": "모닝 브리핑 · 오늘의 자세: 관망",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 25,
+   "us_equity": 30,
+   "gold_commodities": 10,
+   "usd_cash": 15,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "CMCSA"
+   ],
+   "growth": [
+    "MU",
+    "PLTR",
+    "196170.KQ",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "277810.KQ",
+    "CRWD",
+    "003670.KS",
+    "TSLA",
+    "MA"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "컴캐스트"
+   ],
+   "growth": [
+    "마이크론",
+    "팔란티어",
+    "알테오젠",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "레인보우로보틱스",
+    "크라우드스트라이크",
+    "포스코퓨처엠",
+    "테슬라",
+    "마스터카드"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.41,
+    "pb_median": 2.37,
+    "earnings_yield": 4.67,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 24.29,
+    "pb_median": 6.06,
+    "earnings_yield": 4.12,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": false,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "모닝 브리핑 · 오늘의 자세: 관망",
+    "built_at": "2026-12-03 02:03"
+   }
+  }
  }
 }
