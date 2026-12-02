@@ -2256,14 +2256,14 @@
  "2026-12-03": {
   "kospi": 1.22,
   "sp500": -0.04,
-  "headline": "모닝 브리핑 · 오늘의 자세: 관망",
+  "headline": "미국 반도체 급락·금리 5% 넘어 코스피 숨 고르기",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 25,
-   "us_equity": 30,
+   "kr_equity": 20,
+   "us_equity": 25,
    "gold_commodities": 10,
-   "usd_cash": 15,
-   "krw_cash_bonds": 15,
+   "usd_cash": 20,
+   "krw_cash_bonds": 20,
    "alternatives": 5
   },
   "lists": {
@@ -2328,10 +2328,10 @@
   },
   "slots": {
    "am": {
-    "ai": false,
+    "ai": true,
     "stance": "관망 (지금 비중 유지)",
-    "headline": "모닝 브리핑 · 오늘의 자세: 관망",
-    "built_at": "2026-12-03 02:03"
+    "headline": "미국 반도체 급락·금리 5% 넘어 코스피 숨 고르기",
+    "built_at": "2026-12-03 06:10"
    }
   }
  }
