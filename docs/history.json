@@ -2168,13 +2168,13 @@
  "2026-12-02": {
   "kospi": 1.21,
   "sp500": 0.81,
-  "headline": "나이트 브리핑 · 오늘의 자세: 관망",
+  "headline": "금리 5% 위, 오늘 밤 미국장 보합권 관망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 25,
-   "us_equity": 30,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 15,
+   "usd_cash": 17,
    "krw_cash_bonds": 15,
    "alternatives": 5
   },
@@ -2246,10 +2246,10 @@
     "built_at": "2026-12-02 06:14"
    },
    "pm": {
-    "ai": false,
+    "ai": true,
     "stance": "관망 (지금 비중 유지)",
-    "headline": "나이트 브리핑 · 오늘의 자세: 관망",
-    "built_at": "2026-12-02 20:22"
+    "headline": "금리 5% 위, 오늘 밤 미국장 보합권 관망",
+    "built_at": "2026-12-02 21:10"
    }
   }
  }
