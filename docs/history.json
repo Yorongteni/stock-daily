@@ -2256,13 +2256,13 @@
  "2026-12-03": {
   "kospi": 1.22,
   "sp500": -0.04,
-  "headline": "미국 반도체 급락·금리 5% 넘어 코스피 숨 고르기",
+  "headline": "인상 앞둔 밤, 선물 약세 속 고용·엔비디아 청문회",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 20,
+   "kr_equity": 25,
    "us_equity": 25,
    "gold_commodities": 10,
-   "usd_cash": 20,
+   "usd_cash": 15,
    "krw_cash_bonds": 20,
    "alternatives": 5
   },
@@ -2272,7 +2272,7 @@
     "NVDA",
     "064350.KS",
     "GOOGL",
-    "CMCSA"
+    "PYPL"
    ],
    "growth": [
     "MU",
@@ -2286,7 +2286,7 @@
     "CRWD",
     "003670.KS",
     "TSLA",
-    "MA"
+    "141080.KQ"
    ]
   },
   "names": {
@@ -2295,7 +2295,7 @@
     "엔비디아",
     "현대로템",
     "알파벳",
-    "컴캐스트"
+    "페이팔"
    ],
    "growth": [
     "마이크론",
@@ -2309,20 +2309,20 @@
     "크라우드스트라이크",
     "포스코퓨처엠",
     "테슬라",
-    "마스터카드"
+    "리가켐바이오"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.41,
-    "pb_median": 2.37,
-    "earnings_yield": 4.67,
+    "pe_median": 21.97,
+    "pb_median": 2.65,
+    "earnings_yield": 4.55,
     "n": 55
    },
    "us": {
-    "pe_median": 24.29,
-    "pb_median": 6.06,
-    "earnings_yield": 4.12,
+    "pe_median": 24.38,
+    "pb_median": 6.08,
+    "earnings_yield": 4.1,
     "n": 90
    }
   },
@@ -2332,6 +2332,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "미국 반도체 급락·금리 5% 넘어 코스피 숨 고르기",
     "built_at": "2026-12-03 06:10"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "인상 앞둔 밤, 선물 약세 속 고용·엔비디아 청문회",
+    "built_at": "2026-12-03 21:14"
    }
   }
  }
