@@ -3241,7 +3241,14 @@
     "chg4h": -0.07111290011488336,
     "above_ema20_4h": false
    },
-   "status": "pending"
+   "status": "done",
+   "filled_at": "2026-12-02T16:00:00+00:00",
+   "result": "WIN",
+   "result_ko": "익절",
+   "exit": 0.5123,
+   "exit_at": "2026-12-02T23:00:00+00:00",
+   "move_pct": 3.54,
+   "roe3": 10.32
   }
  ]
 }
