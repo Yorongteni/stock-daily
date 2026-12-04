@@ -3304,6 +3304,64 @@
     "chg4h": -0.952133829313027,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "TRXUSDT|SHORT|0.27452|0.26777|0.27789",
+   "symbol": "TRXUSDT",
+   "name": "트론",
+   "side": "SHORT",
+   "picked_at": "2026-12-04T19:00:36Z",
+   "valid_until": "2026-12-04T19:30:36Z",
+   "hold_hours": 24,
+   "entry": 0.27452,
+   "tp": 0.26777,
+   "sl": 0.27789,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": -1.851,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.27415,
+    "chg24": -2.5971718894336533,
+    "chg4h": -2.828483323290669,
+    "rsi1h": 30.05017983850429,
+    "dist1h": -2.2848957117028945,
+    "oi_chg24": -5.639070106965349,
+    "vol_ratio": 0.9529511821373653,
+    "funding": -0.01886951329725,
+    "range24": 4.147364581433519,
+    "hi24": 0.28525,
+    "lo24": 0.27388
+   },
+   "btc": {
+    "rsi4h": 31.133336081154,
+    "chg24": -5.515684685727521,
+    "above_ema20_4h": false
+   },
+   "bias": -2.0,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.63,
+   "btc_ctx": {
+    "price": 48970.2,
+    "chg24": -5.515684685727521,
+    "oi_chg24": -6.28232381929884,
+    "oi_chg4h": -3.6429879227580453,
+    "funding": 0.01,
+    "ls_ratio": 3.57,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -4.845450359343218,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]

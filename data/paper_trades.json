@@ -215,7 +215,7 @@
   },
   {
    "slot": "2026-12-04 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "TRXUSDT",
@@ -229,7 +229,30 @@
    "sl_pct": 1.1,
    "pick_entry": 0.28154,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 51070.4
+   "btc_price": 51070.4,
+   "exit": 0.2842155,
+   "exit_time": "2026-12-04T13:00:00Z",
+   "held_h": 3.3,
+   "pnl_usdt": -2.17,
+   "roe": -3.62
+  },
+  {
+   "slot": "2026-12-05 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "TRXUSDT",
+   "name": "트론",
+   "side": "SHORT",
+   "entry": 0.27401,
+   "entry_time": "2026-12-04T19:01:15Z",
+   "tp": 0.26727254,
+   "sl": 0.27737374,
+   "tp_pct": 2.46,
+   "sl_pct": 1.23,
+   "pick_entry": 0.27452,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 48970.2
   }
  ]
 }
