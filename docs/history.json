@@ -2343,15 +2343,15 @@
  },
  "2026-12-04": {
   "kospi": 3.17,
-  "sp500": 0.07,
-  "headline": "코스피 급반등 뒤 숨 고르기, 고용지표 앞 보합",
-  "stance": "관망 (지금 비중 유지)",
+  "sp500": 0.06,
+  "headline": "오픈AI 쇼크 하루 만에 5% 급락, 오늘 밤 고용이 분수령",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
   "allocation": {
-   "kr_equity": 25,
-   "us_equity": 25,
+   "kr_equity": 20,
+   "us_equity": 28,
    "gold_commodities": 10,
    "usd_cash": 20,
-   "krw_cash_bonds": 15,
+   "krw_cash_bonds": 17,
    "alternatives": 5
   },
   "lists": {
@@ -2360,12 +2360,12 @@
     "NVDA",
     "064350.KS",
     "GOOGL",
-    "PYPL"
+    "214450.KQ"
    ],
    "growth": [
     "MU",
-    "PLTR",
     "196170.KQ",
+    "PLTR",
     "SMCI",
     "042660.KS"
    ],
@@ -2374,7 +2374,7 @@
     "277810.KQ",
     "003670.KS",
     "TSLA",
-    "V"
+    "141080.KQ"
    ]
   },
   "names": {
@@ -2383,12 +2383,12 @@
     "엔비디아",
     "현대로템",
     "알파벳",
-    "페이팔"
+    "파마리서치"
    ],
    "growth": [
     "마이크론",
-    "팔란티어",
     "알테오젠",
+    "팔란티어",
     "슈퍼마이크로",
     "한화오션"
    ],
@@ -2397,20 +2397,20 @@
     "레인보우로보틱스",
     "포스코퓨처엠",
     "테슬라",
-    "비자"
+    "리가켐바이오"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.57,
-    "pb_median": 2.4,
-    "earnings_yield": 4.64,
+    "pe_median": 21.13,
+    "pb_median": 2.19,
+    "earnings_yield": 4.73,
     "n": 55
    },
    "us": {
-    "pe_median": 24.36,
-    "pb_median": 6.2,
-    "earnings_yield": 4.1,
+    "pe_median": 24.2,
+    "pb_median": 6.19,
+    "earnings_yield": 4.13,
     "n": 90
    }
   },
@@ -2420,6 +2420,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "코스피 급반등 뒤 숨 고르기, 고용지표 앞 보합",
     "built_at": "2026-12-04 06:10"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "오픈AI 쇼크 하루 만에 5% 급락, 오늘 밤 고용이 분수령",
+    "built_at": "2026-12-04 21:16"
    }
   }
  }
