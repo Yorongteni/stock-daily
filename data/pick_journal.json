@@ -3365,6 +3365,62 @@
    "status": "done",
    "result": "NO_FILL",
    "result_ko": "미체결"
+  },
+  {
+   "key": "AAVEUSDT|LONG|79.85|82.68|78.12",
+   "symbol": "AAVEUSDT",
+   "name": "에이브",
+   "side": "LONG",
+   "picked_at": "2026-12-06T10:17:46Z",
+   "valid_until": "2026-12-06T10:47:46Z",
+   "hold_hours": 24,
+   "entry": 79.85,
+   "tp": 82.68,
+   "sl": 78.12,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 2.73,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 79.28,
+    "chg24": 3.86479758941438,
+    "chg4h": 1.9023136246786692,
+    "rsi1h": 57.945088066751076,
+    "dist1h": 2.2669414578184055,
+    "oi_chg24": 4.112850290288761,
+    "vol_ratio": 0.4755478259677551,
+    "funding": -0.01211894334747,
+    "range24": 11.238647830474264,
+    "hi24": 79.64,
+    "lo24": 70.73
+   },
+   "btc": {
+    "rsi4h": 28.931044835422327,
+    "chg24": 0.5848863385167675,
+    "above_ema20_4h": false
+   },
+   "bias": -1.5,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.83,
+   "btc_ctx": {
+    "price": 44970.2,
+    "chg24": 0.5848863385167675,
+    "oi_chg24": 3.7592606981092125,
+    "oi_chg4h": 3.8743642617867335,
+    "funding": -0.00310780316513,
+    "ls_ratio": 2.38,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": 1.461881857192921,
+    "above_ema20_4h": false
+   },
+   "status": "pending"
   }
  ]
 }
