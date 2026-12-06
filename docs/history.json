@@ -2428,5 +2428,87 @@
     "built_at": "2026-12-04 21:16"
    }
   }
+ },
+ "2026-12-07": {
+  "kospi": -5.01,
+  "sp500": -1.47,
+  "headline": "미국 반도체 급락·FOMC 인상 앞둔 코스피 하락 출발",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "allocation": {
+   "kr_equity": 20,
+   "us_equity": 25,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 20,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "PYPL"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "277810.KQ",
+    "003670.KS",
+    "V",
+    "TSLA"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "페이팔"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "레인보우로보틱스",
+    "포스코퓨처엠",
+    "비자",
+    "테슬라"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.13,
+    "pb_median": 2.19,
+    "earnings_yield": 4.73,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.6,
+    "pb_median": 6.05,
+    "earnings_yield": 4.24,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "미국 반도체 급락·FOMC 인상 앞둔 코스피 하락 출발",
+    "built_at": "2026-12-07 06:14"
+   }
+  }
  }
 }
