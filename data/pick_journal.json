@@ -3478,6 +3478,64 @@
     "chg4h": 0.19775185079633673,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "LTCUSDT|SHORT|34.75|33.52|35.38",
+   "symbol": "LTCUSDT",
+   "name": "라이트코인",
+   "side": "SHORT",
+   "picked_at": "2026-12-07T01:51:17Z",
+   "valid_until": "2026-12-07T02:21:17Z",
+   "hold_hours": 24,
+   "entry": 34.75,
+   "tp": 33.52,
+   "sl": 35.38,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.144,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 34.98,
+    "chg24": 8.66728797763281,
+    "chg4h": 0.923254472013852,
+    "rsi1h": 64.33024990055088,
+    "dist1h": 3.267809650270026,
+    "oi_chg24": 5.539106790677084,
+    "vol_ratio": 0.9329010910900486,
+    "funding": -0.0074282325167900004,
+    "range24": 8.862206975414527,
+    "hi24": 35.18,
+    "lo24": 32.08
+   },
+   "btc": {
+    "rsi4h": 40.18006450032539,
+    "chg24": 7.115582692289848,
+    "above_ema20_4h": false
+   },
+   "bias": -1.0,
+   "engine": "try_B",
+   "cancel_level": 34.8,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 46277.2,
+    "chg24": 7.115582692289848,
+    "oi_chg24": 5.780103413322069,
+    "oi_chg4h": -0.508237673519063,
+    "funding": -0.0014471981738,
+    "ls_ratio": 2.27,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": -1.2703076021741282,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
