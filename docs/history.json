@@ -2516,5 +2516,87 @@
     "built_at": "2026-12-07 21:14"
    }
   }
+ },
+ "2026-12-08": {
+  "kospi": -0.34,
+  "sp500": -1.02,
+  "headline": "엔비디아 급락·FOMC 앞두고 코스피 약보합 출발",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "allocation": {
+   "kr_equity": 22,
+   "us_equity": 25,
+   "gold_commodities": 12,
+   "usd_cash": 18,
+   "krw_cash_bonds": 18,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "214450.KQ"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "277810.KQ",
+    "003670.KS",
+    "V",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "파마리서치"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "레인보우로보틱스",
+    "포스코퓨처엠",
+    "비자",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.13,
+    "pb_median": 2.19,
+    "earnings_yield": 4.73,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.71,
+    "pb_median": 6.09,
+    "earnings_yield": 4.22,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "엔비디아 급락·FOMC 앞두고 코스피 약보합 출발",
+    "built_at": "2026-12-08 06:13"
+   }
+  }
  }
 }
