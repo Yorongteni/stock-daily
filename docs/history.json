@@ -2430,16 +2430,16 @@
   }
  },
  "2026-12-07": {
-  "kospi": -5.01,
+  "kospi": -0.45,
   "sp500": -1.47,
-  "headline": "미국 반도체 급락·FOMC 인상 앞둔 코스피 하락 출발",
-  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "headline": "FOMC·브로드컴 앞둔 미국장, 반등보다 관망",
+  "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 20,
-   "us_equity": 25,
+   "kr_equity": 22,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 20,
-   "krw_cash_bonds": 20,
+   "usd_cash": 17,
+   "krw_cash_bonds": 18,
    "alternatives": 5
   },
   "lists": {
@@ -2490,9 +2490,9 @@
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.13,
-    "pb_median": 2.19,
-    "earnings_yield": 4.73,
+    "pe_median": 21.57,
+    "pb_median": 2.21,
+    "earnings_yield": 4.64,
     "n": 55
    },
    "us": {
@@ -2508,6 +2508,12 @@
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
     "headline": "미국 반도체 급락·FOMC 인상 앞둔 코스피 하락 출발",
     "built_at": "2026-12-07 06:14"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "FOMC·브로드컴 앞둔 미국장, 반등보다 관망",
+    "built_at": "2026-12-07 21:14"
    }
   }
  }
