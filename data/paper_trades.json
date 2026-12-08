@@ -373,7 +373,7 @@
   },
   {
    "slot": "2026-12-08 09시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "B",
    "symbol": "ALGOUSDT",
@@ -387,7 +387,30 @@
    "sl_pct": 2.33,
    "pick_entry": 0.11085,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 46884.6
+   "btc_price": 46884.6,
+   "exit": 0.11373419,
+   "exit_time": "2026-12-08T02:45:00Z",
+   "held_h": 0.8,
+   "pnl_usdt": 6.18,
+   "roe": 10.31
+  },
+  {
+   "slot": "2026-12-08 21시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "SUIUSDT",
+   "name": "수이",
+   "side": "SHORT",
+   "entry": 0.5967,
+   "entry_time": "2026-12-08T13:09:07Z",
+   "tp": 0.58026419,
+   "sl": 0.6049179,
+   "tp_pct": 2.75,
+   "sl_pct": 1.38,
+   "pick_entry": 0.5954,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47466.6
   }
  ]
 }
