@@ -3599,6 +3599,64 @@
     "chg4h": -1.040765570934255,
     "above_ema20_4h": true
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "ALGOUSDT|LONG|0.11085|0.11478|0.10827",
+   "symbol": "ALGOUSDT",
+   "name": "ALGO",
+   "side": "LONG",
+   "picked_at": "2026-12-08T01:55:08Z",
+   "valid_until": "2026-12-08T02:25:08Z",
+   "hold_hours": 24,
+   "entry": 0.11085,
+   "tp": 0.11478,
+   "sl": 0.10827,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.645,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.10884,
+    "chg24": -10.35334815913022,
+    "chg4h": -2.638876464800063,
+    "rsi1h": 34.35636099324513,
+    "dist1h": -4.763168121624739,
+    "oi_chg24": -3.5695364803564944,
+    "vol_ratio": 0.4750869761613145,
+    "funding": -0.01905621903997,
+    "range24": 16.694230062477022,
+    "hi24": 0.1266,
+    "lo24": 0.10843
+   },
+   "btc": {
+    "rsi4h": 44.69872535407593,
+    "chg24": 1.6463775146673214,
+    "above_ema20_4h": false
+   },
+   "bias": -1.0,
+   "engine": "try_B",
+   "cancel_level": 0.11014,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 46884.6,
+    "chg24": 1.6463775146673214,
+    "oi_chg24": 9.43259986127214,
+    "oi_chg4h": -3.6320754793389587,
+    "funding": -0.00093768506487,
+    "ls_ratio": 1.89,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -1.5208008544013438,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
