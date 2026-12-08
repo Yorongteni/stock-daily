@@ -2604,5 +2604,87 @@
     "built_at": "2026-12-08 21:13"
    }
   }
+ },
+ "2026-12-09": {
+  "kospi": 2.0,
+  "sp500": 0.48,
+  "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "allocation": {
+   "kr_equity": 24,
+   "us_equity": 25,
+   "gold_commodities": 11,
+   "usd_cash": 18,
+   "krw_cash_bonds": 17,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "PYPL"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "277810.KQ",
+    "V",
+    "003670.KS",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "페이팔"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "레인보우로보틱스",
+    "비자",
+    "포스코퓨처엠",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.57,
+    "pb_median": 2.21,
+    "earnings_yield": 4.64,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.88,
+    "pb_median": 6.11,
+    "earnings_yield": 4.19,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": false,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
+    "built_at": "2026-12-09 06:11"
+   }
+  }
  }
 }
