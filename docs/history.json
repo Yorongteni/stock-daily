@@ -2606,16 +2606,16 @@
   }
  },
  "2026-12-09": {
-  "kospi": 2.0,
+  "kospi": -1.27,
   "sp500": 0.48,
-  "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
+  "headline": "FOMC 인상 앞둔 숨 고르기, 오늘 밤 S&P 소폭 약세",
   "stance": "현금 확보·관망 (주식 비중 줄이기)",
   "allocation": {
-   "kr_equity": 24,
+   "kr_equity": 20,
    "us_equity": 25,
-   "gold_commodities": 11,
-   "usd_cash": 18,
-   "krw_cash_bonds": 17,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 20,
    "alternatives": 5
   },
   "lists": {
@@ -2624,7 +2624,7 @@
     "NVDA",
     "064350.KS",
     "GOOGL",
-    "PYPL"
+    "214450.KQ"
    ],
    "growth": [
     "MU",
@@ -2636,8 +2636,8 @@
    "overvalued": [
     "CRWD",
     "277810.KQ",
-    "V",
     "003670.KS",
+    "V",
     "141080.KQ"
    ]
   },
@@ -2647,7 +2647,7 @@
     "엔비디아",
     "현대로템",
     "알파벳",
-    "페이팔"
+    "파마리서치"
    ],
    "growth": [
     "마이크론",
@@ -2659,16 +2659,16 @@
    "overvalued": [
     "크라우드스트라이크",
     "레인보우로보틱스",
-    "비자",
     "포스코퓨처엠",
+    "비자",
     "리가켐바이오"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.57,
+    "pe_median": 21.68,
     "pb_median": 2.21,
-    "earnings_yield": 4.64,
+    "earnings_yield": 4.61,
     "n": 55
    },
    "us": {
@@ -2684,6 +2684,12 @@
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
     "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
     "built_at": "2026-12-09 06:11"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "FOMC 인상 앞둔 숨 고르기, 오늘 밤 S&P 소폭 약세",
+    "built_at": "2026-12-09 21:12"
    }
   }
  }
