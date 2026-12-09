@@ -2692,5 +2692,87 @@
     "built_at": "2026-12-09 21:12"
    }
   }
+ },
+ "2026-12-10": {
+  "kospi": -1.27,
+  "sp500": 0.01,
+  "headline": "연준 매파 인상 뒤 반도체 반등, 코스피 소폭 반등 예상",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 20,
+   "us_equity": 25,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 20,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "PYPL"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "277810.KQ",
+    "003670.KS",
+    "V",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "페이팔"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "레인보우로보틱스",
+    "포스코퓨처엠",
+    "비자",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.84,
+    "pb_median": 2.24,
+    "earnings_yield": 4.58,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.78,
+    "pb_median": 6.08,
+    "earnings_yield": 4.21,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "연준 매파 인상 뒤 반도체 반등, 코스피 소폭 반등 예상",
+    "built_at": "2026-12-10 06:13"
+   }
+  }
  }
 }
