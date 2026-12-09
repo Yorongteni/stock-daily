@@ -396,7 +396,7 @@
   },
   {
    "slot": "2026-12-08 21시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "B",
    "symbol": "SUIUSDT",
@@ -410,11 +410,16 @@
    "sl_pct": 1.38,
    "pick_entry": 0.5954,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47466.6
+   "btc_price": 47466.6,
+   "exit": 0.58026419,
+   "exit_time": "2026-12-09T03:15:00Z",
+   "held_h": 14.1,
+   "pnl_usdt": 4.76,
+   "roe": 7.93
   },
   {
    "slot": "2026-12-09 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "FILUSDT",
@@ -428,7 +433,30 @@
    "sl_pct": 1.91,
    "pick_entry": 0.393,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 47405.2
+   "btc_price": 47405.2,
+   "exit": 0.39948092,
+   "exit_time": "2026-12-09T10:15:00Z",
+   "held_h": 10.2,
+   "pnl_usdt": -3.63,
+   "roe": -6.06
+  },
+  {
+   "slot": "2026-12-09 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "OKBUSDT",
+   "name": "OKB",
+   "side": "LONG",
+   "entry": 80.86,
+   "entry_time": "2026-12-09T11:11:45Z",
+   "tp": 83.72744699,
+   "sl": 79.30596404,
+   "tp_pct": 3.55,
+   "sl_pct": 1.92,
+   "pick_entry": 80.65,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 48515.6
   }
  ]
 }
