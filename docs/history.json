@@ -2780,5 +2780,87 @@
     "built_at": "2026-12-10 21:12"
    }
   }
+ },
+ "2026-12-11": {
+  "kospi": 1.71,
+  "sp500": -2.91,
+  "headline": "연준 긴축에 미국 3% 급락, 코스피 하락 출발 예상",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "allocation": {
+   "kr_equity": 20,
+   "us_equity": 25,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 20,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "214450.KQ"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "277810.KQ",
+    "CRWD",
+    "003670.KS",
+    "V",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "파마리서치"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "레인보우로보틱스",
+    "크라우드스트라이크",
+    "포스코퓨처엠",
+    "비자",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.68,
+    "pb_median": 2.21,
+    "earnings_yield": 4.61,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 22.85,
+    "pb_median": 6.0,
+    "earnings_yield": 4.38,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "연준 긴축에 미국 3% 급락, 코스피 하락 출발 예상",
+    "built_at": "2026-12-11 06:12"
+   }
+  }
  }
 }
