@@ -465,7 +465,7 @@
   },
   {
    "slot": "2026-12-10 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "OKBUSDT",
@@ -479,7 +479,30 @@
    "sl_pct": 2.24,
    "pick_entry": 82.43,
    "btc_label": "4시간 엇갈림 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 49479.1
+   "btc_price": 49479.1,
+   "exit": 80.85371588,
+   "exit_time": "2026-12-10T09:15:00Z",
+   "held_h": 7.7,
+   "pnl_usdt": -4.24,
+   "roe": -7.06
+  },
+  {
+   "slot": "2026-12-11 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "SOLUSDT",
+   "name": "솔라나",
+   "side": "SHORT",
+   "entry": 59.17,
+   "entry_time": "2026-12-10T16:47:22Z",
+   "tp": 57.19267342,
+   "sl": 60.15866329,
+   "tp_pct": 3.34,
+   "sl_pct": 1.67,
+   "pick_entry": 59.25,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 47596.0
   }
  ]
 }
