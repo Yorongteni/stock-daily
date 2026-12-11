@@ -2782,16 +2782,16 @@
   }
  },
  "2026-12-11": {
-  "kospi": 1.71,
+  "kospi": -5.36,
   "sp500": -2.91,
-  "headline": "연준 긴축에 미국 3% 급락, 코스피 하락 출발 예상",
+  "headline": "코스피 5% 급락, 미국 선물은 반등 시도",
   "stance": "현금 확보·관망 (주식 비중 줄이기)",
   "allocation": {
-   "kr_equity": 20,
+   "kr_equity": 15,
    "us_equity": 25,
    "gold_commodities": 10,
    "usd_cash": 20,
-   "krw_cash_bonds": 20,
+   "krw_cash_bonds": 25,
    "alternatives": 5
   },
   "lists": {
@@ -2814,7 +2814,7 @@
     "CRWD",
     "003670.KS",
     "V",
-    "141080.KQ"
+    "090430.KS"
    ]
   },
   "names": {
@@ -2837,14 +2837,14 @@
     "크라우드스트라이크",
     "포스코퓨처엠",
     "비자",
-    "리가켐바이오"
+    "아모레퍼시픽"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.68,
-    "pb_median": 2.21,
-    "earnings_yield": 4.61,
+    "pe_median": 21.78,
+    "pb_median": 2.17,
+    "earnings_yield": 4.59,
     "n": 55
    },
    "us": {
@@ -2860,6 +2860,12 @@
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
     "headline": "연준 긴축에 미국 3% 급락, 코스피 하락 출발 예상",
     "built_at": "2026-12-11 06:12"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "코스피 5% 급락, 미국 선물은 반등 시도",
+    "built_at": "2026-12-11 21:16"
    }
   }
  }
