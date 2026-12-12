@@ -534,7 +534,7 @@
   },
   {
    "slot": "2026-12-12 09시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "OKBUSDT",
@@ -548,7 +548,30 @@
    "sl_pct": 1.82,
    "pick_entry": 83.57,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47386.9
+   "btc_price": 47386.9,
+   "exit": 86.73708388,
+   "exit_time": "2026-12-12T04:45:00Z",
+   "held_h": 2.3,
+   "pnl_usdt": 6.18,
+   "roe": 10.3
+  },
+  {
+   "slot": "2026-12-13 03시",
+   "status": "open",
+   "src": "exp_pick",
+   "grade": "실험",
+   "symbol": "PUMPUSDT",
+   "name": "PUMP",
+   "side": "SHORT",
+   "entry": 0.002364,
+   "entry_time": "2026-12-12T18:01:21Z",
+   "tp": 0.00231989,
+   "sl": 0.00238505,
+   "tp_pct": 1.87,
+   "sl_pct": 0.89,
+   "pick_entry": 0.002358,
+   "btc_label": "4시간 하락 · 1시간 파동 상승 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47851.5
   }
  ]
 }
