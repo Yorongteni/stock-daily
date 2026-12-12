@@ -511,7 +511,7 @@
   },
   {
    "slot": "2026-12-11 15시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "PEPEUSDT",
@@ -525,7 +525,30 @@
    "sl_pct": 1.77,
    "pick_entry": 3.6138e-06,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 46643.8
+   "btc_price": 46643.8,
+   "exit": 3.56e-06,
+   "exit_time": "2026-12-11T13:00:00Z",
+   "held_h": 4.5,
+   "pnl_usdt": -3.51,
+   "roe": -5.85
+  },
+  {
+   "slot": "2026-12-12 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "OKBUSDT",
+   "name": "OKB",
+   "side": "LONG",
+   "entry": 83.77,
+   "entry_time": "2026-12-12T02:25:37Z",
+   "tp": 86.73708388,
+   "sl": 82.24636233,
+   "tp_pct": 3.54,
+   "sl_pct": 1.82,
+   "pick_entry": 83.57,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47386.9
   }
  ]
 }
