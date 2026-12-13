@@ -557,7 +557,7 @@
   },
   {
    "slot": "2026-12-13 03시",
-   "status": "open",
+   "status": "WIN",
    "src": "exp_pick",
    "grade": "실험",
    "symbol": "PUMPUSDT",
@@ -571,7 +571,30 @@
    "sl_pct": 0.89,
    "pick_entry": 0.002358,
    "btc_label": "4시간 하락 · 1시간 파동 상승 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47851.5
+   "btc_price": 47851.5,
+   "exit": 0.00231989,
+   "exit_time": "2026-12-12T18:30:00Z",
+   "held_h": 0.5,
+   "pnl_usdt": 3.16,
+   "roe": 5.27
+  },
+  {
+   "slot": "2026-12-13 15시",
+   "status": "open",
+   "src": "pick",
+   "grade": "A",
+   "symbol": "TRUMPUSDT",
+   "name": "트럼프",
+   "side": "SHORT",
+   "entry": 0.7544,
+   "entry_time": "2026-12-13T07:32:21Z",
+   "tp": 0.72762484,
+   "sl": 0.76858684,
+   "tp_pct": 3.55,
+   "sl_pct": 1.88,
+   "pick_entry": 0.7551,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 48525.5
   }
  ]
 }

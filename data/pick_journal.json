@@ -4141,6 +4141,64 @@
     "chg4h": 0.08467489023624353,
     "above_ema20_4h": true
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "TRUMPUSDT|SHORT|0.7551|0.7283|0.7693",
+   "symbol": "TRUMPUSDT",
+   "name": "트럼프",
+   "side": "SHORT",
+   "picked_at": "2026-12-13T07:31:41Z",
+   "valid_until": "2026-12-13T08:01:41Z",
+   "hold_hours": 24,
+   "entry": 0.7551,
+   "tp": 0.7283,
+   "sl": 0.7693,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.356,
+   "passed": 5,
+   "aligned": true,
+   "missing": [],
+   "feats": {
+    "close": 0.7576,
+    "chg24": 1.7049268358168916,
+    "chg4h": 2.116188165520967,
+    "rsi1h": 63.741576249522836,
+    "dist1h": 2.0440316783266743,
+    "oi_chg24": 2.531189885797236,
+    "vol_ratio": 1.6258875041686873,
+    "funding": -0.018291510964000002,
+    "range24": 5.068637803590283,
+    "hi24": 0.7689,
+    "lo24": 0.7305
+   },
+   "btc": {
+    "rsi4h": 52.141258450498896,
+    "chg24": 1.6394028595458252,
+    "above_ema20_4h": true
+   },
+   "bias": -1.0,
+   "engine": "sweep",
+   "cancel_level": 0.7578,
+   "sweep_score": 0.356,
+   "btc_corr": 0.34,
+   "btc_ctx": {
+    "price": 48525.5,
+    "chg24": 1.6394028595458252,
+    "oi_chg24": 3.003112108703232,
+    "oi_chg4h": -0.34271651094580635,
+    "funding": -0.00038783202023,
+    "ls_ratio": 2.07,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": 0.8653103808033364,
+    "above_ema20_4h": true
+   },
    "status": "pending"
   }
  ]
