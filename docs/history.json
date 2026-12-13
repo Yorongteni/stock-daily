@@ -2868,5 +2868,87 @@
     "built_at": "2026-12-11 21:16"
    }
   }
+ },
+ "2026-12-14": {
+  "kospi": -5.36,
+  "sp500": 0.28,
+  "headline": "코스피 5,000선 반등 시험, 오라클·마이크론 주목",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 20,
+   "us_equity": 30,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "CRM"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "003670.KS",
+    "CRWD",
+    "V",
+    "141080.KQ",
+    "090430.KS"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "세일즈포스"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "포스코퓨처엠",
+    "크라우드스트라이크",
+    "비자",
+    "리가켐바이오",
+    "아모레퍼시픽"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.78,
+    "pb_median": 2.16,
+    "earnings_yield": 4.59,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.47,
+    "pb_median": 6.09,
+    "earnings_yield": 4.26,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "코스피 5,000선 반등 시험, 오라클·마이크론 주목",
+    "built_at": "2026-12-14 06:15"
+   }
+  }
  }
 }
