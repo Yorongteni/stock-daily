@@ -2870,16 +2870,16 @@
   }
  },
  "2026-12-14": {
-  "kospi": -5.36,
+  "kospi": 1.01,
   "sp500": 0.28,
-  "headline": "코스피 5,000선 반등 시험, 오라클·마이크론 주목",
+  "headline": "금리 인상 뒤 AI 불안, 오늘 밤 오라클이 분수령",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 20,
-   "us_equity": 30,
+   "kr_equity": 22,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 20,
-   "krw_cash_bonds": 15,
+   "usd_cash": 17,
+   "krw_cash_bonds": 18,
    "alternatives": 5
   },
   "lists": {
@@ -2898,10 +2898,10 @@
     "042660.KS"
    ],
    "overvalued": [
-    "003670.KS",
     "CRWD",
-    "V",
+    "003670.KS",
     "141080.KQ",
+    "V",
     "090430.KS"
    ]
   },
@@ -2921,17 +2921,17 @@
     "한화오션"
    ],
    "overvalued": [
-    "포스코퓨처엠",
     "크라우드스트라이크",
-    "비자",
+    "포스코퓨처엠",
     "리가켐바이오",
+    "비자",
     "아모레퍼시픽"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.78,
-    "pb_median": 2.16,
+    "pe_median": 21.79,
+    "pb_median": 2.31,
     "earnings_yield": 4.59,
     "n": 55
    },
@@ -2948,6 +2948,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "코스피 5,000선 반등 시험, 오라클·마이크론 주목",
     "built_at": "2026-12-14 06:15"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 인상 뒤 AI 불안, 오늘 밤 오라클이 분수령",
+    "built_at": "2026-12-14 21:13"
    }
   }
  }
