@@ -2956,5 +2956,87 @@
     "built_at": "2026-12-14 21:13"
    }
   }
+ },
+ "2026-12-15": {
+  "kospi": 1.32,
+  "sp500": -1.15,
+  "headline": "미국 반도체 급락에 코스피 5,100선 시험, 오라클 실적이 변수",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 25,
+   "us_equity": 25,
+   "gold_commodities": 10,
+   "usd_cash": 20,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "214450.KQ"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "003670.KS",
+    "PANW",
+    "V",
+    "SHOP",
+    "141080.KQ"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "파마리서치"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "포스코퓨처엠",
+    "팔로알토네트웍스",
+    "비자",
+    "쇼피파이",
+    "리가켐바이오"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.78,
+    "pb_median": 2.16,
+    "earnings_yield": 4.59,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.29,
+    "pb_median": 6.11,
+    "earnings_yield": 4.29,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "미국 반도체 급락에 코스피 5,100선 시험, 오라클 실적이 변수",
+    "built_at": "2026-12-15 06:12"
+   }
+  }
  }
 }
