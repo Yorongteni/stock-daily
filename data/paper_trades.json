@@ -603,7 +603,7 @@
   },
   {
    "slot": "2026-12-14 06시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "ADAUSDT",
@@ -617,7 +617,30 @@
    "sl_pct": 1.13,
    "pick_entry": 0.1236,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 47637.7
+   "btc_price": 47637.7,
+   "exit": 0.12479773,
+   "exit_time": "2026-12-14T01:30:00Z",
+   "held_h": 1.8,
+   "pnl_usdt": -2.24,
+   "roe": -3.73
+  },
+  {
+   "slot": "2026-12-14 21시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "AVAXUSDT",
+   "name": "아발란체",
+   "side": "SHORT",
+   "entry": 5.717,
+   "entry_time": "2026-12-14T13:57:01Z",
+   "tp": 5.57519843,
+   "sl": 5.78790079,
+   "tp_pct": 2.48,
+   "sl_pct": 1.24,
+   "pick_entry": 5.725,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 46931.4
   }
  ]
 }
