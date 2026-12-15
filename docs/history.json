@@ -3048,14 +3048,14 @@
  "2026-12-16": {
   "kospi": -2.36,
   "sp500": -0.17,
-  "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
+  "headline": "미국 긴축 공포에 코스피 하락 출발, 5,000선 사수전",
   "stance": "현금 확보·관망 (주식 비중 줄이기)",
   "allocation": {
-   "kr_equity": 23,
-   "us_equity": 24,
-   "gold_commodities": 12,
+   "kr_equity": 20,
+   "us_equity": 25,
+   "gold_commodities": 10,
    "usd_cash": 20,
-   "krw_cash_bonds": 16,
+   "krw_cash_bonds": 20,
    "alternatives": 5
   },
   "lists": {
@@ -3120,10 +3120,10 @@
   },
   "slots": {
    "am": {
-    "ai": false,
+    "ai": true,
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
-    "headline": "모닝 브리핑 · 오늘의 자세: 현금 확보·관망",
-    "built_at": "2026-12-16 00:47"
+    "headline": "미국 긴축 공포에 코스피 하락 출발, 5,000선 사수전",
+    "built_at": "2026-12-16 06:10"
    }
   }
  }
