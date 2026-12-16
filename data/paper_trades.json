@@ -649,7 +649,7 @@
   },
   {
    "slot": "2026-12-15 18시",
-   "status": "open",
+   "status": "WIN",
    "src": "pick",
    "grade": "A",
    "symbol": "MONUSDT",
@@ -663,7 +663,30 @@
    "sl_pct": 2.74,
    "pick_entry": 0.007802,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 45269.7
+   "btc_price": 45269.7,
+   "exit": 0.00748838,
+   "exit_time": "2026-12-15T16:30:00Z",
+   "held_h": 5.1,
+   "pnl_usdt": 6.17,
+   "roe": 10.28
+  },
+  {
+   "slot": "2026-12-16 12시",
+   "status": "open",
+   "src": "pick",
+   "grade": "A",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "SHORT",
+   "entry": 0.3838,
+   "entry_time": "2026-12-16T05:54:40Z",
+   "tp": 0.37100333,
+   "sl": 0.39019833,
+   "tp_pct": 3.33,
+   "sl_pct": 1.67,
+   "pick_entry": 0.3839,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 44788.1
   }
  ]
 }
