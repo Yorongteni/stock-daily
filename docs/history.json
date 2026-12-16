@@ -3132,5 +3132,87 @@
     "built_at": "2026-12-16 21:19"
    }
   }
+ },
+ "2026-12-17": {
+  "kospi": 0.59,
+  "sp500": 1.17,
+  "headline": "미국 반도체 반등, 마이크론 실적 앞두고 코스피 상승 출발",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 24,
+   "us_equity": 30,
+   "gold_commodities": 10,
+   "usd_cash": 16,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "CRM"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "003670.KS",
+    "141080.KQ",
+    "SHOP",
+    "090430.KS"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "세일즈포스"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "포스코퓨처엠",
+    "리가켐바이오",
+    "쇼피파이",
+    "아모레퍼시픽"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 20.99,
+    "pb_median": 2.27,
+    "earnings_yield": 4.76,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 22.95,
+    "pb_median": 6.19,
+    "earnings_yield": 4.36,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "미국 반도체 반등, 마이크론 실적 앞두고 코스피 상승 출발",
+    "built_at": "2026-12-17 06:13"
+   }
+  }
  }
 }
