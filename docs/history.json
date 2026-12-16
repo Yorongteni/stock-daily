@@ -3046,16 +3046,16 @@
   }
  },
  "2026-12-16": {
-  "kospi": -2.36,
-  "sp500": -0.17,
-  "headline": "미국 긴축 공포에 코스피 하락 출발, 5,000선 사수전",
-  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "kospi": 0.59,
+  "sp500": -1.15,
+  "headline": "코스피 5천 사수, 오늘 밤은 소매판매·마이크론 앞 관망",
+  "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 20,
-   "us_equity": 25,
+   "us_equity": 30,
    "gold_commodities": 10,
    "usd_cash": 20,
-   "krw_cash_bonds": 20,
+   "krw_cash_bonds": 15,
    "alternatives": 5
   },
   "lists": {
@@ -3077,8 +3077,8 @@
     "003670.KS",
     "PANW",
     "141080.KQ",
-    "SHOP",
-    "090430.KS"
+    "042700.KS",
+    "V"
    ]
   },
   "names": {
@@ -3100,21 +3100,21 @@
     "포스코퓨처엠",
     "팔로알토네트웍스",
     "리가켐바이오",
-    "쇼피파이",
-    "아모레퍼시픽"
+    "한미반도체",
+    "비자"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.79,
-    "pb_median": 2.31,
-    "earnings_yield": 4.59,
+    "pe_median": 20.73,
+    "pb_median": 2.23,
+    "earnings_yield": 4.82,
     "n": 55
    },
    "us": {
-    "pe_median": 23.04,
-    "pb_median": 6.2,
-    "earnings_yield": 4.34,
+    "pe_median": 23.29,
+    "pb_median": 6.11,
+    "earnings_yield": 4.29,
     "n": 90
    }
   },
@@ -3124,6 +3124,12 @@
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
     "headline": "미국 긴축 공포에 코스피 하락 출발, 5,000선 사수전",
     "built_at": "2026-12-16 06:10"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "코스피 5천 사수, 오늘 밤은 소매판매·마이크론 앞 관망",
+    "built_at": "2026-12-16 21:19"
    }
   }
  }
