@@ -672,7 +672,7 @@
   },
   {
    "slot": "2026-12-16 12시",
-   "status": "open",
+   "status": "LOSS",
    "src": "pick",
    "grade": "A",
    "symbol": "FILUSDT",
@@ -686,11 +686,16 @@
    "sl_pct": 1.67,
    "pick_entry": 0.3839,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 44788.1
+   "btc_price": 44788.1,
+   "exit": 0.39019833,
+   "exit_time": "2026-12-16T18:45:00Z",
+   "held_h": 12.8,
+   "pnl_usdt": -3.2,
+   "roe": -5.33
   },
   {
    "slot": "2026-12-17 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "DOGEUSDT",
@@ -704,7 +709,30 @@
    "sl_pct": 1.84,
    "pick_entry": 0.04304,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 42829.9
+   "btc_price": 42829.9,
+   "exit": 0.04372816,
+   "exit_time": "2026-12-16T20:00:00Z",
+   "held_h": 2.9,
+   "pnl_usdt": -3.5,
+   "roe": -5.84
+  },
+  {
+   "slot": "2026-12-17 06시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ETHUSDT",
+   "name": "이더리움",
+   "side": "SHORT",
+   "entry": 1357.55,
+   "entry_time": "2026-12-16T23:26:53Z",
+   "tp": 1309.45238338,
+   "sl": 1386.32490462,
+   "tp_pct": 3.54,
+   "sl_pct": 2.12,
+   "pick_entry": 1362.98,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 44160.6
   }
  ]
 }
