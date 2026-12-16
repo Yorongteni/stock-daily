@@ -687,6 +687,24 @@
    "pick_entry": 0.3839,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
    "btc_price": 44788.1
+  },
+  {
+   "slot": "2026-12-17 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "DOGEUSDT",
+   "name": "도지코인",
+   "side": "SHORT",
+   "entry": 0.04294,
+   "entry_time": "2026-12-16T17:07:07Z",
+   "tp": 0.04141355,
+   "sl": 0.04372816,
+   "tp_pct": 3.55,
+   "sl_pct": 1.84,
+   "pick_entry": 0.04304,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 42829.9
   }
  ]
 }
