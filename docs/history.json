@@ -3134,16 +3134,16 @@
   }
  },
  "2026-12-17": {
-  "kospi": 0.59,
+  "kospi": 2.26,
   "sp500": 1.17,
-  "headline": "미국 반도체 반등, 마이크론 실적 앞두고 코스피 상승 출발",
+  "headline": "마이크론 발표 앞둔 반등, 오늘 밤 미국장 +1~2% 전망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 24,
+   "kr_equity": 22,
    "us_equity": 30,
    "gold_commodities": 10,
-   "usd_cash": 16,
-   "krw_cash_bonds": 15,
+   "usd_cash": 17,
+   "krw_cash_bonds": 16,
    "alternatives": 5
   },
   "lists": {
@@ -3164,9 +3164,9 @@
    "overvalued": [
     "CRWD",
     "003670.KS",
+    "042700.KS",
     "141080.KQ",
-    "SHOP",
-    "090430.KS"
+    "SHOP"
    ]
   },
   "names": {
@@ -3187,16 +3187,16 @@
    "overvalued": [
     "크라우드스트라이크",
     "포스코퓨처엠",
+    "한미반도체",
     "리가켐바이오",
-    "쇼피파이",
-    "아모레퍼시픽"
+    "쇼피파이"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 20.99,
-    "pb_median": 2.27,
-    "earnings_yield": 4.76,
+    "pe_median": 21.04,
+    "pb_median": 2.25,
+    "earnings_yield": 4.75,
     "n": 55
    },
    "us": {
@@ -3212,6 +3212,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "미국 반도체 반등, 마이크론 실적 앞두고 코스피 상승 출발",
     "built_at": "2026-12-17 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "마이크론 발표 앞둔 반등, 오늘 밤 미국장 +1~2% 전망",
+    "built_at": "2026-12-17 21:13"
    }
   }
  }
