@@ -4562,6 +4562,64 @@
     "chg4h": 1.1866946359005084,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "AVAXUSDT|LONG|5.828|6.013|5.735",
+   "symbol": "AVAXUSDT",
+   "name": "아발란체",
+   "side": "LONG",
+   "picked_at": "2026-12-17T05:44:14Z",
+   "valid_until": "2026-12-17T06:14:14Z",
+   "hold_hours": 24,
+   "entry": 5.828,
+   "tp": 6.013,
+   "sl": 5.735,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 2.69,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 5.799,
+    "chg24": 3.4058487874465158,
+    "chg4h": 1.2218537266538618,
+    "rsi1h": 68.31555512581522,
+    "dist1h": 2.3229171729135745,
+    "oi_chg24": 7.606553945573946,
+    "vol_ratio": 0.7561980943629005,
+    "funding": 0.01,
+    "range24": 6.828763579927586,
+    "hi24": 5.839,
+    "lo24": 5.443
+   },
+   "btc": {
+    "rsi4h": 47.115808867116456,
+    "chg24": -0.08548450843076694,
+    "above_ema20_4h": false
+   },
+   "bias": -1.5,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.77,
+   "btc_ctx": {
+    "price": 45083.0,
+    "chg24": -0.08548450843076694,
+    "oi_chg24": 3.1587073963518675,
+    "oi_chg4h": 2.0102074601043185,
+    "funding": 0.00721963165401,
+    "ls_ratio": 2.47,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": 1.4667947434405733,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
