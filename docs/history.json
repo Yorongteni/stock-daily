@@ -3222,16 +3222,16 @@
   }
  },
  "2026-12-18": {
-  "kospi": 2.26,
+  "kospi": -0.06,
   "sp500": 3.19,
-  "headline": "美 반도체 급반등, 코스피 5,200선 안착 시험",
-  "stance": "골라서 매수 (좋은 종목만 조금씩)",
+  "headline": "반도체 급등 뒤 숨 고르기, 오늘 밤은 보합",
+  "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 25,
-   "us_equity": 30,
+   "kr_equity": 22,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 15,
-   "krw_cash_bonds": 15,
+   "usd_cash": 18,
+   "krw_cash_bonds": 17,
    "alternatives": 5
   },
   "lists": {
@@ -3282,9 +3282,9 @@
   },
   "valuation": {
    "kr": {
-    "pe_median": 20.73,
-    "pb_median": 2.23,
-    "earnings_yield": 4.82,
+    "pe_median": 21.24,
+    "pb_median": 2.25,
+    "earnings_yield": 4.71,
     "n": 55
    },
    "us": {
@@ -3300,6 +3300,12 @@
     "stance": "골라서 매수 (좋은 종목만 조금씩)",
     "headline": "美 반도체 급반등, 코스피 5,200선 안착 시험",
     "built_at": "2026-12-18 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "반도체 급등 뒤 숨 고르기, 오늘 밤은 보합",
+    "built_at": "2026-12-18 21:14"
    }
   }
  }
