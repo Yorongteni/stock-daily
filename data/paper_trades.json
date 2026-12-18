@@ -787,7 +787,7 @@
   },
   {
    "slot": "2026-12-18 03시",
-   "status": "open",
+   "status": "TIME",
    "src": "try_pick",
    "grade": "B",
    "symbol": "DOTUSDT",
@@ -801,7 +801,12 @@
    "sl_pct": 2.15,
    "pick_entry": 0.5805,
    "btc_label": "4시간 하락 · 1시간 파동 상승 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 46292.3
+   "btc_price": 46292.3,
+   "exit": 0.5873,
+   "exit_time": "2026-12-18T18:30:00Z",
+   "held_h": 24.1,
+   "pnl_usdt": -1.99,
+   "roe": -3.32
   },
   {
    "slot": "2026-12-18 06시",
@@ -874,7 +879,7 @@
   },
   {
    "slot": "2026-12-19 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "BCHUSDT",
@@ -888,7 +893,30 @@
    "sl_pct": 1.98,
    "pick_entry": 176.18,
    "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 45147.3
+   "btc_price": 45147.3,
+   "exit": 179.19091384,
+   "exit_time": "2026-12-18T18:15:00Z",
+   "held_h": 2.0,
+   "pnl_usdt": -3.75,
+   "roe": -6.26
+  },
+  {
+   "slot": "2026-12-19 06시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "SUIUSDT",
+   "name": "수이",
+   "side": "LONG",
+   "entry": 0.5845,
+   "entry_time": "2026-12-18T21:08:10Z",
+   "tp": 0.60525326,
+   "sl": 0.57397298,
+   "tp_pct": 3.55,
+   "sl_pct": 1.8,
+   "pick_entry": 0.583,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 45542.2
   }
  ]
 }
