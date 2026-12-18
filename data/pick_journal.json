@@ -4851,6 +4851,64 @@
     "chg4h": -1.6080436991096292,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "ETHUSDT|LONG|1428.17|1477.49|1403.51",
+   "symbol": "ETHUSDT",
+   "name": "이더리움",
+   "side": "LONG",
+   "picked_at": "2026-12-18T09:28:29Z",
+   "valid_until": "2026-12-18T09:58:29Z",
+   "hold_hours": 24,
+   "entry": 1428.17,
+   "tp": 1477.49,
+   "sl": 1403.51,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 2.273,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 1432.98,
+    "chg24": 2.1732620320855602,
+    "chg4h": 0.44862538378500005,
+    "rsi1h": 48.72529312699687,
+    "dist1h": -0.44045721843505303,
+    "oi_chg24": 8.412915090127115,
+    "vol_ratio": 0.4406167533583835,
+    "funding": -0.00465609556674,
+    "range24": 7.516504068444782,
+    "hi24": 1508.7,
+    "lo24": 1400.99
+   },
+   "btc": {
+    "rsi4h": 45.38391771645448,
+    "chg24": -0.4124313171509897,
+    "above_ema20_4h": false
+   },
+   "bias": -1.5,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.88,
+   "btc_ctx": {
+    "price": 44605.3,
+    "chg24": -0.4124313171509897,
+    "oi_chg24": -1.7332489002203522,
+    "oi_chg4h": -0.5534795645571355,
+    "funding": 0.0014103555801,
+    "ls_ratio": 2.17,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": 0.1573112768880094,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
