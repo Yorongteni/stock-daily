@@ -902,7 +902,7 @@
   },
   {
    "slot": "2026-12-19 06시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "SUIUSDT",
@@ -916,11 +916,16 @@
    "sl_pct": 1.8,
    "pick_entry": 0.583,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 45542.2
+   "btc_price": 45542.2,
+   "exit": 0.60525326,
+   "exit_time": "2026-12-19T01:15:00Z",
+   "held_h": 4.1,
+   "pnl_usdt": 6.19,
+   "roe": 10.32
   },
   {
    "slot": "2026-12-19 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "BCHUSDT",
@@ -934,7 +939,30 @@
    "sl_pct": 2.02,
    "pick_entry": 178.91,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 45705.7
+   "btc_price": 45705.7,
+   "exit": 182.00968085,
+   "exit_time": "2026-12-19T01:15:00Z",
+   "held_h": 0.8,
+   "pnl_usdt": -3.84,
+   "roe": -6.4
+  },
+  {
+   "slot": "2026-12-19 15시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "NEARUSDT",
+   "name": "니어",
+   "side": "SHORT",
+   "entry": 2.441,
+   "entry_time": "2026-12-19T06:09:46Z",
+   "tp": 2.39298033,
+   "sl": 2.46500984,
+   "tp_pct": 1.97,
+   "sl_pct": 0.98,
+   "pick_entry": 2.44,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47107.8
   }
  ]
 }
