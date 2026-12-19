@@ -917,6 +917,24 @@
    "pick_entry": 0.583,
    "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 45542.2
+  },
+  {
+   "slot": "2026-12-19 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "BCHUSDT",
+   "name": "비트코인캐시",
+   "side": "SHORT",
+   "entry": 178.4,
+   "entry_time": "2026-12-19T00:25:55Z",
+   "tp": 172.07807277,
+   "sl": 182.00968085,
+   "tp_pct": 3.54,
+   "sl_pct": 2.02,
+   "pick_entry": 178.91,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 45705.7
   }
  ]
 }
