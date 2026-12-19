@@ -948,7 +948,7 @@
   },
   {
    "slot": "2026-12-19 15시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "B",
    "symbol": "NEARUSDT",
@@ -962,11 +962,16 @@
    "sl_pct": 0.98,
    "pick_entry": 2.44,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47107.8
+   "btc_price": 47107.8,
+   "exit": 2.39298033,
+   "exit_time": "2026-12-19T12:30:00Z",
+   "held_h": 6.3,
+   "pnl_usdt": 3.34,
+   "roe": 5.57
   },
   {
    "slot": "2026-12-19 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "DOGEUSDT",
@@ -980,7 +985,30 @@
    "sl_pct": 0.68,
    "pick_entry": 0.05028,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47204.8
+   "btc_price": 47204.8,
+   "exit": 0.05048912,
+   "exit_time": "2026-12-19T16:30:00Z",
+   "held_h": 4.5,
+   "pnl_usdt": -1.42,
+   "roe": -2.36
+  },
+  {
+   "slot": "2026-12-20 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "UNIUSDT",
+   "name": "유니스왑",
+   "side": "LONG",
+   "entry": 4.494,
+   "entry_time": "2026-12-19T16:58:29Z",
+   "tp": 4.65335459,
+   "sl": 4.41382159,
+   "tp_pct": 3.55,
+   "sl_pct": 1.78,
+   "pick_entry": 4.484,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47152.6
   }
  ]
 }
