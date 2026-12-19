@@ -994,7 +994,7 @@
   },
   {
    "slot": "2026-12-20 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "UNIUSDT",
@@ -1008,7 +1008,30 @@
    "sl_pct": 1.78,
    "pick_entry": 4.484,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47152.6
+   "btc_price": 47152.6,
+   "exit": 4.41382159,
+   "exit_time": "2026-12-19T17:30:00Z",
+   "held_h": 0.5,
+   "pnl_usdt": -3.41,
+   "roe": -5.68
+  },
+  {
+   "slot": "2026-12-20 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ARBUSDT",
+   "name": "아비트럼",
+   "side": "SHORT",
+   "entry": 0.10757,
+   "entry_time": "2026-12-19T20:14:39Z",
+   "tp": 0.10459553,
+   "sl": 0.10905723,
+   "tp_pct": 2.77,
+   "sl_pct": 1.38,
+   "pick_entry": 0.10777,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 46907.2
   }
  ]
 }
