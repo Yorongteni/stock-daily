@@ -3308,5 +3308,87 @@
     "built_at": "2026-12-18 21:14"
    }
   }
+ },
+ "2026-12-21": {
+  "kospi": -0.06,
+  "sp500": 1.46,
+  "headline": "반도체 악재 속 미국 반등, 코스피 5,150 보합 전망",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 22,
+   "us_equity": 30,
+   "gold_commodities": 10,
+   "usd_cash": 15,
+   "krw_cash_bonds": 18,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "GOOGL",
+    "CRM"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "042660.KS"
+   ],
+   "overvalued": [
+    "CRWD",
+    "003670.KS",
+    "141080.KQ",
+    "042700.KS",
+    "TSLA"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "알파벳",
+    "세일즈포스"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "한화오션"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "포스코퓨처엠",
+    "리가켐바이오",
+    "한미반도체",
+    "테슬라"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.24,
+    "pb_median": 2.25,
+    "earnings_yield": 4.71,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.6,
+    "pb_median": 6.41,
+    "earnings_yield": 4.24,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "반도체 악재 속 미국 반등, 코스피 5,150 보합 전망",
+    "built_at": "2026-12-21 06:14"
+   }
+  }
  }
 }
