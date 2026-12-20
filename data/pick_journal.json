@@ -5378,8 +5378,14 @@
     "chg4h": 0.6400006831228211,
     "above_ema20_4h": true
    },
-   "status": "pending",
-   "filled_at": "2026-12-20T00:00:00+00:00"
+   "status": "done",
+   "filled_at": "2026-12-20T00:00:00+00:00",
+   "result": "LOSS",
+   "result_ko": "손절",
+   "exit": 174.27,
+   "exit_at": "2026-12-20T05:00:00+00:00",
+   "move_pct": -2.18,
+   "roe3": -6.85
   },
   {
    "key": "TRUMPUSDT|SHORT|0.7577|0.7309|0.7714",
@@ -5433,6 +5439,63 @@
     "covering": false,
     "above_ema20_1h": false,
     "chg4h": -1.2299427740861972,
+    "above_ema20_4h": true
+   },
+   "status": "pending",
+   "filled_at": "2026-12-20T05:00:00+00:00"
+  },
+  {
+   "key": "WLDUSDT|LONG|0.2544|0.2606|0.2513",
+   "symbol": "WLDUSDT",
+   "name": "월드코인",
+   "side": "LONG",
+   "picked_at": "2026-12-20T10:46:37Z",
+   "valid_until": "2026-12-20T11:16:37Z",
+   "hold_hours": 24,
+   "entry": 0.2544,
+   "tp": 0.2606,
+   "sl": 0.2513,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 1.033,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.2531,
+    "chg24": -2.3157082207641935,
+    "chg4h": -1.6323357947920556,
+    "rsi1h": 45.983375995039296,
+    "dist1h": -1.1750363623349802,
+    "oi_chg24": -3.174179408079536,
+    "vol_ratio": 0.27455127912892513,
+    "funding": 0.01,
+    "range24": 5.373370209403398,
+    "hi24": 0.2654,
+    "lo24": 0.2518
+   },
+   "btc": {
+    "rsi4h": 54.3898000620347,
+    "chg24": -1.28974810703059,
+    "above_ema20_4h": true
+   },
+   "bias": 0.0,
+   "engine": "try_B",
+   "cancel_level": 0.2518,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 46370.1,
+    "chg24": -1.28974810703059,
+    "oi_chg24": -3.4096767650568682,
+    "oi_chg4h": 0.9100464771614414,
+    "funding": 0.00014963902788,
+    "ls_ratio": 1.97,
+    "trend4": 0,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.001507012992590262,
     "above_ema20_4h": true
    },
    "status": "pending"

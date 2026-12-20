@@ -1078,6 +1078,24 @@
    "pick_entry": 0.7577,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 46468.9
+  },
+  {
+   "slot": "2026-12-20 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "WLDUSDT",
+   "name": "월드코인",
+   "side": "LONG",
+   "entry": 0.2543,
+   "entry_time": "2026-12-20T10:47:18Z",
+   "tp": 0.26049756,
+   "sl": 0.25120122,
+   "tp_pct": 2.44,
+   "sl_pct": 1.22,
+   "pick_entry": 0.2544,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 46370.1
   }
  ]
 }
