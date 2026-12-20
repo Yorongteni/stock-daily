@@ -1063,7 +1063,7 @@
   },
   {
    "slot": "2026-12-20 12시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "TRUMPUSDT",
@@ -1077,11 +1077,16 @@
    "sl_pct": 1.81,
    "pick_entry": 0.7577,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 46468.9
+   "btc_price": 46468.9,
+   "exit": 0.76977107,
+   "exit_time": "2026-12-20T13:45:00Z",
+   "held_h": 8.9,
+   "pnl_usdt": -3.45,
+   "roe": -5.75
   },
   {
    "slot": "2026-12-20 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "WLDUSDT",
@@ -1095,7 +1100,30 @@
    "sl_pct": 1.22,
    "pick_entry": 0.2544,
    "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 46370.1
+   "btc_price": 46370.1,
+   "exit": 0.25120122,
+   "exit_time": "2026-12-20T12:00:00Z",
+   "held_h": 1.2,
+   "pnl_usdt": -2.39,
+   "roe": -3.99
+  },
+  {
+   "slot": "2026-12-21 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "TAOUSDT",
+   "name": "비텐서",
+   "side": "SHORT",
+   "entry": 170.52,
+   "entry_time": "2026-12-20T16:06:54Z",
+   "tp": 164.72563107,
+   "sl": 173.42217101,
+   "tp_pct": 3.4,
+   "sl_pct": 1.7,
+   "pick_entry": 170.98,
+   "btc_label": "4시간 하락 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 46357.2
   }
  ]
 }
