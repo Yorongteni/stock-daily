@@ -3396,5 +3396,87 @@
     "built_at": "2026-12-21 21:16"
    }
   }
+ },
+ "2026-12-22": {
+  "kospi": 2.72,
+  "sp500": 0.66,
+  "headline": "금리 5% 위에서 코스피 반등 이어갈까",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 25,
+   "us_equity": 28,
+   "gold_commodities": 10,
+   "usd_cash": 17,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "CRM",
+    "GOOGL"
+   ],
+   "growth": [
+    "MU",
+    "196170.KQ",
+    "PLTR",
+    "SMCI",
+    "277810.KQ"
+   ],
+   "overvalued": [
+    "277810.KQ",
+    "CRWD",
+    "003670.KS",
+    "141080.KQ",
+    "042700.KS"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "세일즈포스",
+    "알파벳"
+   ],
+   "growth": [
+    "마이크론",
+    "알테오젠",
+    "팔란티어",
+    "슈퍼마이크로",
+    "레인보우로보틱스"
+   ],
+   "overvalued": [
+    "레인보우로보틱스",
+    "크라우드스트라이크",
+    "포스코퓨처엠",
+    "리가켐바이오",
+    "한미반도체"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 20.93,
+    "pb_median": 2.13,
+    "earnings_yield": 4.78,
+    "n": 56
+   },
+   "us": {
+    "pe_median": 23.73,
+    "pb_median": 6.03,
+    "earnings_yield": 4.21,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 5% 위에서 코스피 반등 이어갈까",
+    "built_at": "2026-12-22 06:20"
+   }
+  }
  }
 }
