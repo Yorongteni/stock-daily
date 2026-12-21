@@ -5752,6 +5752,64 @@
     "chg4h": -0.6687187965672194,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "SOLUSDT|LONG|57.69|58.77|57.22",
+   "symbol": "SOLUSDT",
+   "name": "솔라나",
+   "side": "LONG",
+   "picked_at": "2026-12-21T15:00:03Z",
+   "valid_until": "2026-12-21T15:30:03Z",
+   "hold_hours": 24,
+   "entry": 57.69,
+   "tp": 58.77,
+   "sl": 57.22,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.296,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 57.69,
+    "chg24": -3.7698081734779123,
+    "chg4h": -0.15576323987539809,
+    "rsi1h": 36.017797161852556,
+    "dist1h": -1.517077462939631,
+    "oi_chg24": -1.5255339468739804,
+    "vol_ratio": 1.0208895165375487,
+    "funding": 0.0011659324215999999,
+    "range24": 5.84156699601317,
+    "hi24": 60.62,
+    "lo24": 57.25
+   },
+   "btc": {
+    "rsi4h": 41.816917473491614,
+    "chg24": -2.402256665352283,
+    "above_ema20_4h": false
+   },
+   "bias": -2.0,
+   "engine": "try_B",
+   "cancel_level": 57.52,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 45042.7,
+    "chg24": -2.402256665352283,
+    "oi_chg24": -0.37581122261032274,
+    "oi_chg4h": -0.9082671542557375,
+    "funding": 0.00030406701337,
+    "ls_ratio": 2.62,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.11131314027228711,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
