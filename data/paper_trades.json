@@ -1170,6 +1170,24 @@
    "pick_entry": 182.3,
    "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
    "btc_price": 46332.8
+  },
+  {
+   "slot": "2026-12-21 12시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ARBUSDT",
+   "name": "아비트럼",
+   "side": "SHORT",
+   "entry": 0.10934,
+   "entry_time": "2026-12-21T05:27:32Z",
+   "tp": 0.10547026,
+   "sl": 0.11150426,
+   "tp_pct": 3.54,
+   "sl_pct": 1.98,
+   "pick_entry": 0.10963,
+   "btc_label": "4시간 하락 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 45567.6
   }
  ]
 }
