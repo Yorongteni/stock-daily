@@ -3398,15 +3398,15 @@
   }
  },
  "2026-12-22": {
-  "kospi": 2.72,
+  "kospi": -2.28,
   "sp500": 0.66,
-  "headline": "금리 5% 위에서 코스피 반등 이어갈까",
-  "stance": "관망 (지금 비중 유지)",
+  "headline": "반도체 규제 쇼크, 오늘 밤은 방어가 우선",
+  "stance": "현금 확보·관망 (주식 비중 줄이기)",
   "allocation": {
-   "kr_equity": 25,
-   "us_equity": 28,
+   "kr_equity": 20,
+   "us_equity": 30,
    "gold_commodities": 10,
-   "usd_cash": 17,
+   "usd_cash": 20,
    "krw_cash_bonds": 15,
    "alternatives": 5
   },
@@ -3427,10 +3427,10 @@
    ],
    "overvalued": [
     "277810.KQ",
-    "CRWD",
-    "003670.KS",
+    "PANW",
     "141080.KQ",
-    "042700.KS"
+    "003670.KS",
+    "SHOP"
    ]
   },
   "names": {
@@ -3450,17 +3450,17 @@
    ],
    "overvalued": [
     "레인보우로보틱스",
-    "크라우드스트라이크",
-    "포스코퓨처엠",
+    "팔로알토네트웍스",
     "리가켐바이오",
-    "한미반도체"
+    "포스코퓨처엠",
+    "쇼피파이"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 20.93,
-    "pb_median": 2.13,
-    "earnings_yield": 4.78,
+    "pe_median": 21.52,
+    "pb_median": 2.24,
+    "earnings_yield": 4.65,
     "n": 56
    },
    "us": {
@@ -3476,6 +3476,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "금리 5% 위에서 코스피 반등 이어갈까",
     "built_at": "2026-12-22 06:20"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "현금 확보·관망 (주식 비중 줄이기)",
+    "headline": "반도체 규제 쇼크, 오늘 밤은 방어가 우선",
+    "built_at": "2026-12-22 21:13"
    }
   }
  }
