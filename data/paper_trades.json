@@ -1316,7 +1316,7 @@
   },
   {
    "slot": "2026-12-23 09시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "AAVEUSDT",
@@ -1330,7 +1330,30 @@
    "sl_pct": 2.18,
    "pick_entry": 92.81,
    "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 47696.0
+   "btc_price": 47696.0,
+   "exit": 89.19205258,
+   "exit_time": "2026-12-23T02:30:00Z",
+   "held_h": 2.0,
+   "pnl_usdt": 6.18,
+   "roe": 10.3
+  },
+  {
+   "slot": "2026-12-23 15시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ETHUSDT",
+   "name": "이더리움",
+   "side": "LONG",
+   "entry": 1524.72,
+   "entry_time": "2026-12-23T07:12:30Z",
+   "tp": 1578.74215715,
+   "sl": 1491.05765008,
+   "tp_pct": 3.54,
+   "sl_pct": 2.21,
+   "pick_entry": 1520.99,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 47352.6
   }
  ]
 }
