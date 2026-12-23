@@ -3486,16 +3486,16 @@
   }
  },
  "2026-12-23": {
-  "kospi": -2.21,
-  "sp500": -0.42,
-  "headline": "美 반도체 수출통제 쇼크, 코스피 5,100선 방어전",
-  "stance": "현금 확보·관망 (주식 비중 줄이기)",
+  "kospi": 0.97,
+  "sp500": 0.66,
+  "headline": "PCE 발표 앞둔 밤, 반도체 규제와 금리 5%가 관건",
+  "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 20,
-   "us_equity": 25,
+   "kr_equity": 22,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 20,
-   "krw_cash_bonds": 20,
+   "usd_cash": 18,
+   "krw_cash_bonds": 17,
    "alternatives": 5
   },
   "lists": {
@@ -3516,9 +3516,9 @@
    "overvalued": [
     "277810.KQ",
     "PANW",
-    "V",
+    "141080.KQ",
     "SHOP",
-    "042700.KS"
+    "ARM"
    ]
   },
   "names": {
@@ -3539,22 +3539,22 @@
    "overvalued": [
     "레인보우로보틱스",
     "팔로알토네트웍스",
-    "비자",
+    "리가켐바이오",
     "쇼피파이",
-    "한미반도체"
+    "ARM"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.46,
-    "pb_median": 2.2,
-    "earnings_yield": 4.66,
+    "pe_median": 21.78,
+    "pb_median": 2.3,
+    "earnings_yield": 4.59,
     "n": 56
    },
    "us": {
-    "pe_median": 23.55,
-    "pb_median": 6.05,
-    "earnings_yield": 4.25,
+    "pe_median": 23.73,
+    "pb_median": 6.03,
+    "earnings_yield": 4.21,
     "n": 90
    }
   },
@@ -3564,6 +3564,12 @@
     "stance": "현금 확보·관망 (주식 비중 줄이기)",
     "headline": "美 반도체 수출통제 쇼크, 코스피 5,100선 방어전",
     "built_at": "2026-12-23 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "PCE 발표 앞둔 밤, 반도체 규제와 금리 5%가 관건",
+    "built_at": "2026-12-23 21:13"
    }
   }
  }
