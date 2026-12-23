@@ -1362,7 +1362,7 @@
   },
   {
    "slot": "2026-12-23 21시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "AAVEUSDT",
@@ -1376,7 +1376,30 @@
    "sl_pct": 1.7,
    "pick_entry": 89.44,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 46478.9
+   "btc_price": 46478.9,
+   "exit": 90.76677102,
+   "exit_time": "2026-12-23T17:30:00Z",
+   "held_h": 2.6,
+   "pnl_usdt": -3.26,
+   "roe": -5.43
+  },
+  {
+   "slot": "2026-12-24 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "TRUMPUSDT",
+   "name": "트럼프",
+   "side": "LONG",
+   "entry": 0.7618,
+   "entry_time": "2026-12-23T20:38:54Z",
+   "tp": 0.78878857,
+   "sl": 0.74494469,
+   "tp_pct": 3.54,
+   "sl_pct": 2.21,
+   "pick_entry": 0.7593,
+   "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47205.2
   }
  ]
 }
