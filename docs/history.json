@@ -3574,16 +3574,16 @@
   }
  },
  "2026-12-24": {
-  "kospi": 0.97,
-  "sp500": 0.4,
-  "headline": "물가 부담 속 산타랠리, 코스피 5,200 지키기",
+  "kospi": 0.48,
+  "sp500": 0.82,
+  "headline": "반도체 규제 vs 휴전 연장, 단축장 보합 전망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 25,
-   "us_equity": 28,
+   "kr_equity": 20,
+   "us_equity": 30,
    "gold_commodities": 10,
-   "usd_cash": 17,
-   "krw_cash_bonds": 15,
+   "usd_cash": 15,
+   "krw_cash_bonds": 20,
    "alternatives": 5
   },
   "lists": {
@@ -3604,9 +3604,9 @@
    "overvalued": [
     "277810.KQ",
     "PANW",
-    "003670.KS",
     "SHOP",
-    "V"
+    "V",
+    "003670.KS"
    ]
   },
   "names": {
@@ -3627,16 +3627,16 @@
    "overvalued": [
     "레인보우로보틱스",
     "팔로알토네트웍스",
-    "포스코퓨처엠",
     "쇼피파이",
-    "비자"
+    "비자",
+    "포스코퓨처엠"
    ]
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.52,
-    "pb_median": 2.24,
-    "earnings_yield": 4.65,
+    "pe_median": 21.66,
+    "pb_median": 2.29,
+    "earnings_yield": 4.62,
     "n": 56
    },
    "us": {
@@ -3652,6 +3652,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "물가 부담 속 산타랠리, 코스피 5,200 지키기",
     "built_at": "2026-12-24 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "반도체 규제 vs 휴전 연장, 단축장 보합 전망",
+    "built_at": "2026-12-24 21:13"
    }
   }
  }
