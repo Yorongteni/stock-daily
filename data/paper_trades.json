@@ -1400,6 +1400,24 @@
    "pick_entry": 0.7593,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 47205.2
+  },
+  {
+   "slot": "2026-12-24 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "PEPEUSDT",
+   "name": "페페",
+   "side": "SHORT",
+   "entry": 3.9008e-06,
+   "entry_time": "2026-12-24T01:25:03Z",
+   "tp": 3.78e-06,
+   "sl": 3.96e-06,
+   "tp_pct": 3.18,
+   "sl_pct": 1.59,
+   "pick_entry": 3.9075e-06,
+   "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 47153.0
   }
  ]
 }
