@@ -1385,7 +1385,7 @@
   },
   {
    "slot": "2026-12-24 03시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "TRUMPUSDT",
@@ -1399,7 +1399,12 @@
    "sl_pct": 2.21,
    "pick_entry": 0.7593,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 47205.2
+   "btc_price": 47205.2,
+   "exit": 0.74494469,
+   "exit_time": "2026-12-24T20:00:00Z",
+   "held_h": 23.4,
+   "pnl_usdt": -4.18,
+   "roe": -6.97
   },
   {
    "slot": "2026-12-24 09시",
@@ -1449,7 +1454,7 @@
   },
   {
    "slot": "2026-12-25 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "ARBUSDT",
@@ -1463,7 +1468,30 @@
    "sl_pct": 2.22,
    "pick_entry": 0.11093,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49696.1
+   "btc_price": 49696.1,
+   "exit": 0.10881224,
+   "exit_time": "2026-12-24T18:15:00Z",
+   "held_h": 1.8,
+   "pnl_usdt": -4.19,
+   "roe": -6.98
+  },
+  {
+   "slot": "2026-12-25 06시",
+   "status": "open",
+   "src": "pick",
+   "grade": "A",
+   "symbol": "BCHUSDT",
+   "name": "비트코인캐시",
+   "side": "LONG",
+   "entry": 183.3,
+   "entry_time": "2026-12-24T21:58:49Z",
+   "tp": 187.78636364,
+   "sl": 181.05681818,
+   "tp_pct": 2.45,
+   "sl_pct": 1.22,
+   "pick_entry": 183.04,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 48555.8
   }
  ]
 }
