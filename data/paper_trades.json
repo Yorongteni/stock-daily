@@ -1477,7 +1477,7 @@
   },
   {
    "slot": "2026-12-25 06시",
-   "status": "open",
+   "status": "WIN",
    "src": "pick",
    "grade": "A",
    "symbol": "BCHUSDT",
@@ -1491,7 +1491,12 @@
    "sl_pct": 1.22,
    "pick_entry": 183.04,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 48555.8
+   "btc_price": 48555.8,
+   "exit": 187.78636364,
+   "exit_time": "2026-12-25T07:45:00Z",
+   "held_h": 9.8,
+   "pnl_usdt": 4.21,
+   "roe": 7.01
   },
   {
    "slot": "2026-12-25 09시",
@@ -1510,6 +1515,24 @@
    "pick_entry": 0.813,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
    "btc_price": 49461.9
+  },
+  {
+   "slot": "2026-12-25 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "XRPUSDT",
+   "name": "리플",
+   "side": "LONG",
+   "entry": 0.8238,
+   "entry_time": "2026-12-25T10:21:52Z",
+   "tp": 0.84532613,
+   "sl": 0.813087,
+   "tp_pct": 2.61,
+   "sl_pct": 1.3,
+   "pick_entry": 0.8228,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 50340.3
   }
  ]
 }
