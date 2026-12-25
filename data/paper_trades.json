@@ -1518,7 +1518,7 @@
   },
   {
    "slot": "2026-12-25 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "XRPUSDT",
@@ -1532,7 +1532,30 @@
    "sl_pct": 1.3,
    "pick_entry": 0.8228,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 50340.3
+   "btc_price": 50340.3,
+   "exit": 0.813087,
+   "exit_time": "2026-12-25T15:00:00Z",
+   "held_h": 4.6,
+   "pnl_usdt": -2.54,
+   "roe": -4.23
+  },
+  {
+   "slot": "2026-12-26 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "PUMPUSDT",
+   "name": "PUMP",
+   "side": "LONG",
+   "entry": 0.003093,
+   "entry_time": "2026-12-25T17:41:48Z",
+   "tp": 0.00320225,
+   "sl": 0.00302384,
+   "tp_pct": 3.53,
+   "sl_pct": 2.24,
+   "pick_entry": 0.003086,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 49340.5
   }
  ]
 }
