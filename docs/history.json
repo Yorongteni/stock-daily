@@ -3664,13 +3664,13 @@
  "2026-12-25": {
   "kospi": 0.48,
   "sp500": 0.71,
-  "headline": "성탄 휴장 뒤 월요일, 반도체 규제가 변수",
+  "headline": "성탄 휴장, 반도체 규제 변수 쌓인 채 관망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 22,
    "us_equity": 30,
-   "gold_commodities": 10,
-   "usd_cash": 15,
+   "gold_commodities": 8,
+   "usd_cash": 17,
    "krw_cash_bonds": 18,
    "alternatives": 5
   },
@@ -3722,9 +3722,9 @@
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.78,
-    "pb_median": 2.3,
-    "earnings_yield": 4.59,
+    "pe_median": 21.66,
+    "pb_median": 2.29,
+    "earnings_yield": 4.62,
     "n": 56
    },
    "us": {
@@ -3740,6 +3740,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "성탄 휴장 뒤 월요일, 반도체 규제가 변수",
     "built_at": "2026-12-25 06:13"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "성탄 휴장, 반도체 규제 변수 쌓인 채 관망",
+    "built_at": "2026-12-25 21:13"
    }
   }
  }
