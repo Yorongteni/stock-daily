@@ -1556,6 +1556,24 @@
    "pick_entry": 0.003086,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
    "btc_price": 49340.5
+  },
+  {
+   "slot": "2026-12-26 06시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "PUMPUSDT",
+   "name": "PUMP",
+   "side": "LONG",
+   "entry": 0.003152,
+   "entry_time": "2026-12-25T22:48:57Z",
+   "tp": 0.00326328,
+   "sl": 0.00309385,
+   "tp_pct": 3.53,
+   "sl_pct": 1.84,
+   "pick_entry": 0.003144,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 49840.8
   }
  ]
 }
