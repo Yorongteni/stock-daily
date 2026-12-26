@@ -1564,7 +1564,7 @@
   },
   {
    "slot": "2026-12-26 06시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PUMPUSDT",
@@ -1578,7 +1578,12 @@
    "sl_pct": 1.84,
    "pick_entry": 0.003144,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 49840.8
+   "btc_price": 49840.8,
+   "exit": 0.00309385,
+   "exit_time": "2026-12-26T05:00:00Z",
+   "held_h": 6.2,
+   "pnl_usdt": -3.52,
+   "roe": -5.86
   },
   {
    "slot": "2026-12-26 09시",
@@ -1597,6 +1602,24 @@
    "pick_entry": 3.9127e-06,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 49526.5
+  },
+  {
+   "slot": "2026-12-26 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "TAOUSDT",
+   "name": "비텐서",
+   "side": "LONG",
+   "entry": 174.06,
+   "entry_time": "2026-12-26T09:49:19Z",
+   "tp": 180.22345578,
+   "sl": 170.37194841,
+   "tp_pct": 3.54,
+   "sl_pct": 2.12,
+   "pick_entry": 173.68,
+   "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 48938.1
   }
  ]
 }
