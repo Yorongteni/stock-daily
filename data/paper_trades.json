@@ -1546,7 +1546,7 @@
   },
   {
    "slot": "2026-12-26 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PUMPUSDT",
@@ -1560,7 +1560,12 @@
    "sl_pct": 2.24,
    "pick_entry": 0.003086,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 49340.5
+   "btc_price": 49340.5,
+   "exit": 0.00302384,
+   "exit_time": "2026-12-26T16:00:00Z",
+   "held_h": 22.3,
+   "pnl_usdt": -4.22,
+   "roe": -7.04
   },
   {
    "slot": "2026-12-26 06시",
@@ -1587,7 +1592,7 @@
   },
   {
    "slot": "2026-12-26 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PEPEUSDT",
@@ -1601,7 +1606,12 @@
    "sl_pct": 1.69,
    "pick_entry": 3.9127e-06,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49526.5
+   "btc_price": 49526.5,
+   "exit": 3.85e-06,
+   "exit_time": "2026-12-26T10:00:00Z",
+   "held_h": 7.0,
+   "pnl_usdt": -3.26,
+   "roe": -5.43
   },
   {
    "slot": "2026-12-26 18시",
@@ -1620,6 +1630,24 @@
    "pick_entry": 173.68,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 48938.1
+  },
+  {
+   "slot": "2026-12-27 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "HYPEUSDT",
+   "name": "하이퍼리퀴드",
+   "side": "LONG",
+   "entry": 69.774,
+   "entry_time": "2026-12-26T16:19:10Z",
+   "tp": 71.19283012,
+   "sl": 69.06408429,
+   "tp_pct": 2.03,
+   "sl_pct": 1.02,
+   "pick_entry": 69.684,
+   "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 49335.2
   }
  ]
 }
