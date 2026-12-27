@@ -7067,6 +7067,64 @@
     "chg4h": -0.313859747335826,
     "above_ema20_4h": true
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "UNIUSDT|LONG|4.579|4.727|4.505",
+   "symbol": "UNIUSDT",
+   "name": "유니스왑",
+   "side": "LONG",
+   "picked_at": "2026-12-27T07:07:16Z",
+   "valid_until": "2026-12-27T07:37:16Z",
+   "hold_hours": 24,
+   "entry": 4.579,
+   "tp": 4.727,
+   "sl": 4.505,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 1.828,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 4.571,
+    "chg24": 3.815580286168526,
+    "chg4h": 1.8720748829953067,
+    "rsi1h": 64.83025358353012,
+    "dist1h": 1.7815719455447576,
+    "oi_chg24": 4.949669810910429,
+    "vol_ratio": 1.697941191727801,
+    "funding": -0.00045140365678000003,
+    "range24": 4.484795449573399,
+    "hi24": 4.586,
+    "lo24": 4.381
+   },
+   "btc": {
+    "rsi4h": 57.28080327025757,
+    "chg24": 0.7305428611702922,
+    "above_ema20_4h": true
+   },
+   "bias": 1.5,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.59,
+   "btc_ctx": {
+    "price": 49408.6,
+    "chg24": 0.7305428611702922,
+    "oi_chg24": 0.7433589343314839,
+    "oi_chg4h": 0.7057228316796449,
+    "funding": 0.00376434321946,
+    "ls_ratio": 1.51,
+    "trend4": 1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": 0.22990421674012396,
+    "above_ema20_4h": true
+   },
    "status": "pending"
   }
  ]
