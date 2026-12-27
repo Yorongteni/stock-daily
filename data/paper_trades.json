@@ -1740,6 +1740,24 @@
    "pick_entry": 69.365,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 49728.4
+  },
+  {
+   "slot": "2026-12-28 03시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ZECUSDT",
+   "name": "지캐시",
+   "side": "LONG",
+   "entry": 825.81,
+   "entry_time": "2026-12-27T19:42:20Z",
+   "tp": 855.07406291,
+   "sl": 809.70925144,
+   "tp_pct": 3.54,
+   "sl_pct": 1.95,
+   "pick_entry": 823.72,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 50146.8
   }
  ]
 }
