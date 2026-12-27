@@ -1661,7 +1661,7 @@
   },
   {
    "slot": "2026-12-27 03시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "UNIUSDT",
@@ -1675,7 +1675,12 @@
    "sl_pct": 1.18,
    "pick_entry": 4.506,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49421.0
+   "btc_price": 49421.0,
+   "exit": 4.61811873,
+   "exit_time": "2026-12-27T08:15:00Z",
+   "held_h": 11.4,
+   "pnl_usdt": 4.08,
+   "roe": 6.79
   },
   {
    "slot": "2026-12-27 09시",
@@ -1697,7 +1702,7 @@
   },
   {
    "slot": "2026-12-27 15시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "UNIUSDT",
@@ -1711,7 +1716,30 @@
    "sl_pct": 1.62,
    "pick_entry": 4.579,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49408.6
+   "btc_price": 49408.6,
+   "exit": 4.51483839,
+   "exit_time": "2026-12-27T13:30:00Z",
+   "held_h": 6.4,
+   "pnl_usdt": -3.11,
+   "roe": -5.18
+  },
+  {
+   "slot": "2026-12-27 21시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "HYPEUSDT",
+   "name": "하이퍼리퀴드",
+   "side": "LONG",
+   "entry": 69.425,
+   "entry_time": "2026-12-27T14:29:36Z",
+   "tp": 71.174512,
+   "sl": 68.550244,
+   "tp_pct": 2.52,
+   "sl_pct": 1.26,
+   "pick_entry": 69.365,
+   "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 49728.4
   }
  ]
 }

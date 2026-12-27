@@ -7010,8 +7010,14 @@
     "chg4h": 0.2528573078395766,
     "above_ema20_4h": true
    },
-   "status": "pending",
-   "filled_at": "2026-12-26T21:00:00+00:00"
+   "status": "done",
+   "filled_at": "2026-12-26T21:00:00+00:00",
+   "result": "WIN",
+   "result_ko": "익절",
+   "exit": 4.613,
+   "exit_at": "2026-12-27T08:00:00+00:00",
+   "move_pct": 2.37,
+   "roe3": 6.82
   },
   {
    "key": "ONDOUSDT|SHORT|0.154|0.1491|0.1565",
@@ -7123,6 +7129,64 @@
     "covering": false,
     "above_ema20_1h": true,
     "chg4h": 0.22990421674012396,
+    "above_ema20_4h": true
+   },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "HYPEUSDT|LONG|69.365|71.113|68.491",
+   "symbol": "HYPEUSDT",
+   "name": "하이퍼리퀴드",
+   "side": "LONG",
+   "picked_at": "2026-12-27T14:28:58Z",
+   "valid_until": "2026-12-27T14:58:58Z",
+   "hold_hours": 24,
+   "entry": 69.365,
+   "tp": 71.113,
+   "sl": 68.491,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.914,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 69.019,
+    "chg24": -1.1245773881152843,
+    "chg4h": 0.13783297545121798,
+    "rsi1h": 44.44984553845855,
+    "dist1h": -0.28190484090886425,
+    "oi_chg24": 0.03461287761865606,
+    "vol_ratio": 1.6338553165213796,
+    "funding": 0.00114742368169,
+    "range24": 2.749967400281076,
+    "hi24": 70.423,
+    "lo24": 68.525
+   },
+   "btc": {
+    "rsi4h": 62.70514314608651,
+    "chg24": 0.277965470781254,
+    "above_ema20_4h": true
+   },
+   "bias": 1.5,
+   "engine": "try_B",
+   "cancel_level": 68.737,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 49728.4,
+    "chg24": 0.277965470781254,
+    "oi_chg24": 0.9020657107126961,
+    "oi_chg4h": -0.9936639449781959,
+    "funding": -0.0017921170738900002,
+    "ls_ratio": 1.46,
+    "trend4": 1,
+    "covering": false,
+    "above_ema20_1h": true,
+    "chg4h": -0.16937853585245932,
     "above_ema20_4h": true
    },
    "status": "pending"
