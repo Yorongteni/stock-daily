@@ -1730,7 +1730,7 @@
   },
   {
    "slot": "2026-12-27 21시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "HYPEUSDT",
@@ -1744,7 +1744,12 @@
    "sl_pct": 1.26,
    "pick_entry": 69.365,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49728.4
+   "btc_price": 49728.4,
+   "exit": 68.550244,
+   "exit_time": "2026-12-28T05:15:00Z",
+   "held_h": 14.8,
+   "pnl_usdt": -2.47,
+   "roe": -4.11
   },
   {
    "slot": "2026-12-28 03시",
@@ -1786,6 +1791,24 @@
    "pick_entry": 4.515,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
    "btc_price": 49142.6
+  },
+  {
+   "slot": "2026-12-28 15시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "PEPEUSDT",
+   "name": "페페",
+   "side": "LONG",
+   "entry": 3.7624e-06,
+   "entry_time": "2026-12-28T06:12:29Z",
+   "tp": 3.9e-06,
+   "sl": 3.69e-06,
+   "tp_pct": 3.54,
+   "sl_pct": 1.79,
+   "pick_entry": 3.7532e-06,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 48354.8
   }
  ]
 }
