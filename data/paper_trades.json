@@ -1855,6 +1855,24 @@
    "pick_entry": 95.76,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 48818.4
+  },
+  {
+   "slot": "2026-12-29 15시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "NEARUSDT",
+   "name": "니어",
+   "side": "LONG",
+   "entry": 2.22,
+   "entry_time": "2026-12-29T08:17:15Z",
+   "tp": 2.29821138,
+   "sl": 2.17186992,
+   "tp_pct": 3.52,
+   "sl_pct": 2.17,
+   "pick_entry": 2.214,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 48494.1
   }
  ]
 }
