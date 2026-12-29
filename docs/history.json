@@ -3838,15 +3838,15 @@
   }
  },
  "2026-12-29": {
-  "kospi": -2.05,
+  "kospi": 1.93,
   "sp500": -0.16,
-  "headline": "쿠바 공습·반도체 규제, 코스피 5,140 보합 약세",
+  "headline": "금리 5% 부담 속 연말 장, 보합권 점검",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
-   "kr_equity": 22,
-   "us_equity": 30,
+   "kr_equity": 25,
+   "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 18,
+   "usd_cash": 17,
    "krw_cash_bonds": 15,
    "alternatives": 5
   },
@@ -3860,14 +3860,14 @@
    ],
    "growth": [
     "AVGO",
-    "196170.KQ",
     "PLTR",
+    "196170.KQ",
     "SMCI",
     "277810.KQ"
    ],
    "overvalued": [
-    "277810.KQ",
     "PANW",
+    "277810.KQ",
     "V",
     "141080.KQ",
     "SHOP"
@@ -3883,14 +3883,14 @@
    ],
    "growth": [
     "브로드컴",
-    "알테오젠",
     "팔란티어",
+    "알테오젠",
     "슈퍼마이크로",
     "레인보우로보틱스"
    ],
    "overvalued": [
-    "레인보우로보틱스",
     "팔로알토네트웍스",
+    "레인보우로보틱스",
     "비자",
     "리가켐바이오",
     "쇼피파이"
@@ -3898,15 +3898,15 @@
   },
   "valuation": {
    "kr": {
-    "pe_median": 21.66,
-    "pb_median": 2.29,
-    "earnings_yield": 4.62,
-    "n": 56
+    "pe_median": 21.73,
+    "pb_median": 2.46,
+    "earnings_yield": 4.6,
+    "n": 55
    },
    "us": {
-    "pe_median": 23.75,
+    "pe_median": 24.12,
     "pb_median": 6.13,
-    "earnings_yield": 4.21,
+    "earnings_yield": 4.15,
     "n": 90
    }
   },
@@ -3916,6 +3916,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "쿠바 공습·반도체 규제, 코스피 5,140 보합 약세",
     "built_at": "2026-12-29 06:12"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 5% 부담 속 연말 장, 보합권 점검",
+    "built_at": "2026-12-29 21:15"
    }
   }
  }
