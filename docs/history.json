@@ -3924,5 +3924,87 @@
     "built_at": "2026-12-29 21:15"
    }
   }
+ },
+ "2026-12-30": {
+  "kospi": 1.93,
+  "sp500": -0.34,
+  "headline": "연말 마지막 장, 금리 5%·반도체 규제 속 보합",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 25,
+   "us_equity": 28,
+   "gold_commodities": 10,
+   "usd_cash": 17,
+   "krw_cash_bonds": 15,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "CRM",
+    "GOOGL"
+   ],
+   "growth": [
+    "AVGO",
+    "PLTR",
+    "196170.KQ",
+    "SMCI",
+    "277810.KQ"
+   ],
+   "overvalued": [
+    "277810.KQ",
+    "PANW",
+    "V",
+    "141080.KQ",
+    "SHOP"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "세일즈포스",
+    "알파벳"
+   ],
+   "growth": [
+    "브로드컴",
+    "팔란티어",
+    "알테오젠",
+    "슈퍼마이크로",
+    "레인보우로보틱스"
+   ],
+   "overvalued": [
+    "레인보우로보틱스",
+    "팔로알토네트웍스",
+    "비자",
+    "리가켐바이오",
+    "쇼피파이"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.53,
+    "pb_median": 2.37,
+    "earnings_yield": 4.64,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 24.12,
+    "pb_median": 6.16,
+    "earnings_yield": 4.15,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "연말 마지막 장, 금리 5%·반도체 규제 속 보합",
+    "built_at": "2026-12-30 06:13"
+   }
+  }
  }
 }
