@@ -7426,8 +7426,14 @@
     "chg4h": 0.8398542202570525,
     "above_ema20_4h": false
    },
-   "status": "pending",
-   "filled_at": "2026-12-28T17:00:00+00:00"
+   "status": "done",
+   "filled_at": "2026-12-28T17:00:00+00:00",
+   "result": "LOSS",
+   "result_ko": "손절",
+   "exit": 67.258,
+   "exit_at": "2026-12-29T11:00:00+00:00",
+   "move_pct": -1.38,
+   "roe3": -4.43
   },
   {
    "key": "AAVEUSDT|LONG|95.76|99.15|93.84",
@@ -7539,6 +7545,64 @@
     "covering": true,
     "above_ema20_1h": false,
     "chg4h": -1.3056275928330905,
+    "above_ema20_4h": false
+   },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "NEARUSDT|LONG|2.253|2.333|2.206",
+   "symbol": "NEARUSDT",
+   "name": "니어",
+   "side": "LONG",
+   "picked_at": "2026-12-29T17:11:34Z",
+   "valid_until": "2026-12-29T17:41:34Z",
+   "hold_hours": 24,
+   "entry": 2.253,
+   "tp": 2.333,
+   "sl": 2.206,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 4.096,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 2.261,
+    "chg24": 6.100422336931047,
+    "chg4h": 0.9374999999999858,
+    "rsi1h": 64.07952565941115,
+    "dist1h": 1.9318489833425545,
+    "oi_chg24": 6.873576979349938,
+    "vol_ratio": 1.8935048518363373,
+    "funding": 0.01,
+    "range24": 7.4303405572755485,
+    "hi24": 2.277,
+    "lo24": 2.109
+   },
+   "btc": {
+    "rsi4h": 45.16356283755713,
+    "chg24": -0.9029907068663192,
+    "above_ema20_4h": false
+   },
+   "bias": -0.5,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.58,
+   "btc_ctx": {
+    "price": 48109.7,
+    "chg24": -0.9029907068663192,
+    "oi_chg24": -1.3207420071269071,
+    "oi_chg4h": -1.1489214903473655,
+    "funding": 0.007053054789379999,
+    "ls_ratio": 1.93,
+    "trend4": 0,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.3255725443473665,
     "above_ema20_4h": false
    },
    "status": "pending"
