@@ -1960,7 +1960,7 @@
   },
   {
    "slot": "2026-12-30 18시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "DOTUSDT",
@@ -1974,7 +1974,30 @@
    "sl_pct": 1.74,
    "pick_entry": 0.5401,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 48768.3
+   "btc_price": 48768.3,
+   "exit": 0.53187911,
+   "exit_time": "2026-12-30T15:30:00Z",
+   "held_h": 3.7,
+   "pnl_usdt": -3.33,
+   "roe": -5.55
+  },
+  {
+   "slot": "2026-12-31 06시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "AAVEUSDT",
+   "name": "에이브",
+   "side": "LONG",
+   "entry": 95.91,
+   "entry_time": "2026-12-30T23:23:56Z",
+   "tp": 99.3070839,
+   "sl": 93.85571623,
+   "tp_pct": 3.54,
+   "sl_pct": 2.14,
+   "pick_entry": 95.71,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 49773.8
   }
  ]
 }
