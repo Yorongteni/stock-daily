@@ -7663,6 +7663,63 @@
     "chg4h": 0.16925299679814998,
     "above_ema20_4h": false
    },
+   "status": "pending",
+   "filled_at": "2026-12-29T23:00:00+00:00"
+  },
+  {
+   "key": "BNBUSDT|LONG|456.91|465.48|453.99",
+   "symbol": "BNBUSDT",
+   "name": "BNB",
+   "side": "LONG",
+   "picked_at": "2026-12-30T03:29:34Z",
+   "valid_until": "2026-12-30T03:59:34Z",
+   "hold_hours": 24,
+   "entry": 456.91,
+   "tp": 465.48,
+   "sl": 453.99,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.332,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 456.45,
+    "chg24": -1.2205414529637153,
+    "chg4h": -0.22950819672131217,
+    "rsi1h": 40.94479476979056,
+    "dist1h": -0.392919095769928,
+    "oi_chg24": -5.007690574726709,
+    "vol_ratio": 0.748738571453253,
+    "funding": -0.00018708842208000001,
+    "range24": 2.287216562602694,
+    "hi24": 464.66,
+    "lo24": 454.22
+   },
+   "btc": {
+    "rsi4h": 43.95658558517703,
+    "chg24": -1.3536133188183896,
+    "above_ema20_4h": false
+   },
+   "bias": -1.0,
+   "engine": "try_B",
+   "cancel_level": 455.4,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 48200.2,
+    "chg24": -1.3536133188183896,
+    "oi_chg24": -1.8007321807473997,
+    "oi_chg4h": -1.353074851805669,
+    "funding": 0.00551821802931,
+    "ls_ratio": 2.1,
+    "trend4": 0,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": 0.15748391399466755,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]

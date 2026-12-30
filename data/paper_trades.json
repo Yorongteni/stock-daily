@@ -1891,7 +1891,7 @@
   },
   {
    "slot": "2026-12-30 00시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "NEARUSDT",
@@ -1905,7 +1905,12 @@
    "sl_pct": 2.09,
    "pick_entry": 2.253,
    "btc_label": "4시간 엇갈림 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 48109.7
+   "btc_price": 48109.7,
+   "exit": 2.34128407,
+   "exit_time": "2026-12-30T00:30:00Z",
+   "held_h": 7.3,
+   "pnl_usdt": 6.19,
+   "roe": 10.32
   },
   {
    "slot": "2026-12-30 06시",
@@ -1924,6 +1929,24 @@
    "pick_entry": 0.1172,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 48054.9
+  },
+  {
+   "slot": "2026-12-30 12시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "BNBUSDT",
+   "name": "BNB",
+   "side": "LONG",
+   "entry": 456.18,
+   "entry_time": "2026-12-30T03:30:08Z",
+   "tp": 464.73630781,
+   "sl": 453.26466525,
+   "tp_pct": 1.88,
+   "sl_pct": 0.64,
+   "pick_entry": 456.91,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 48200.2
   }
  ]
 }
