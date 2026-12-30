@@ -1914,7 +1914,7 @@
   },
   {
    "slot": "2026-12-30 06시",
-   "status": "open",
+   "status": "WIN",
    "src": "exp_pick",
    "grade": "실험",
    "symbol": "ENAUSDT",
@@ -1928,11 +1928,16 @@
    "sl_pct": 1.09,
    "pick_entry": 0.1172,
    "btc_label": "4시간 엇갈림 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 48054.9
+   "btc_price": 48054.9,
+   "exit": 0.11971913,
+   "exit_time": "2026-12-30T05:15:00Z",
+   "held_h": 6.5,
+   "pnl_usdt": 3.73,
+   "roe": 6.22
   },
   {
    "slot": "2026-12-30 12시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "BNBUSDT",
@@ -1946,7 +1951,30 @@
    "sl_pct": 0.64,
    "pick_entry": 456.91,
    "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 48200.2
+   "btc_price": 48200.2,
+   "exit": 453.26466525,
+   "exit_time": "2026-12-30T04:00:00Z",
+   "held_h": 0.5,
+   "pnl_usdt": -1.35,
+   "roe": -2.25
+  },
+  {
+   "slot": "2026-12-30 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "DOTUSDT",
+   "name": "폴카닷",
+   "side": "LONG",
+   "entry": 0.5413,
+   "entry_time": "2026-12-30T11:49:13Z",
+   "tp": 0.56004155,
+   "sl": 0.53187911,
+   "tp_pct": 3.46,
+   "sl_pct": 1.74,
+   "pick_entry": 0.5401,
+   "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 48768.3
   }
  ]
 }
