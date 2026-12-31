@@ -4016,14 +4016,14 @@
  "2026-12-31": {
   "kospi": -1.16,
   "sp500": -0.84,
-  "headline": "연말 휴장, 금리 5%·연준 인상 경계 속 1월 4일 보합 출발",
+  "headline": "금리 5%·유가 급등, 美 증시 약세 출발 전망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 20,
-   "us_equity": 30,
+   "us_equity": 25,
    "gold_commodities": 10,
    "usd_cash": 20,
-   "krw_cash_bonds": 15,
+   "krw_cash_bonds": 20,
    "alternatives": 5
   },
   "lists": {
@@ -4092,6 +4092,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "연말 휴장, 금리 5%·연준 인상 경계 속 1월 4일 보합 출발",
     "built_at": "2026-12-31 08:26"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 5%·유가 급등, 美 증시 약세 출발 전망",
+    "built_at": "2026-12-31 21:13"
    }
   }
  }
