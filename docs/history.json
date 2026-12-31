@@ -4100,5 +4100,87 @@
     "built_at": "2026-12-31 21:13"
    }
   }
+ },
+ "2027-01-01": {
+  "kospi": -1.16,
+  "sp500": -0.9,
+  "headline": "금리 5.2%·반도체 규제, 1/4 코스피 보합권 출발",
+  "stance": "관망 (지금 비중 유지)",
+  "allocation": {
+   "kr_equity": 22,
+   "us_equity": 28,
+   "gold_commodities": 10,
+   "usd_cash": 18,
+   "krw_cash_bonds": 17,
+   "alternatives": 5
+  },
+  "lists": {
+   "value": [
+    "SMCI",
+    "NVDA",
+    "064350.KS",
+    "CRM",
+    "GOOGL"
+   ],
+   "growth": [
+    "AVGO",
+    "PLTR",
+    "196170.KQ",
+    "SMCI",
+    "277810.KQ"
+   ],
+   "overvalued": [
+    "CRWD",
+    "277810.KQ",
+    "141080.KQ",
+    "TSLA",
+    "SHOP"
+   ]
+  },
+  "names": {
+   "value": [
+    "슈퍼마이크로",
+    "엔비디아",
+    "현대로템",
+    "세일즈포스",
+    "알파벳"
+   ],
+   "growth": [
+    "브로드컴",
+    "팔란티어",
+    "알테오젠",
+    "슈퍼마이크로",
+    "레인보우로보틱스"
+   ],
+   "overvalued": [
+    "크라우드스트라이크",
+    "레인보우로보틱스",
+    "리가켐바이오",
+    "테슬라",
+    "쇼피파이"
+   ]
+  },
+  "valuation": {
+   "kr": {
+    "pe_median": 21.88,
+    "pb_median": 2.45,
+    "earnings_yield": 4.57,
+    "n": 55
+   },
+   "us": {
+    "pe_median": 23.65,
+    "pb_median": 6.12,
+    "earnings_yield": 4.23,
+    "n": 90
+   }
+  },
+  "slots": {
+   "am": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 5.2%·반도체 규제, 1/4 코스피 보합권 출발",
+    "built_at": "2027-01-01 06:14"
+   }
+  }
  }
 }
