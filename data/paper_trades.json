@@ -2006,7 +2006,7 @@
   },
   {
    "slot": "2026-12-31 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "FILUSDT",
@@ -2020,11 +2020,16 @@
    "sl_pct": 1.96,
    "pick_entry": 0.4603,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 51232.7
+   "btc_price": 51232.7,
+   "exit": 0.4521824,
+   "exit_time": "2026-12-31T14:45:00Z",
+   "held_h": 13.7,
+   "pnl_usdt": -3.72,
+   "roe": -6.2
   },
   {
    "slot": "2026-12-31 15시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "BCHUSDT",
@@ -2038,7 +2043,30 @@
    "sl_pct": 1.97,
    "pick_entry": 192.05,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 51229.5
+   "btc_price": 51229.5,
+   "exit": 188.91700963,
+   "exit_time": "2026-12-31T10:15:00Z",
+   "held_h": 2.3,
+   "pnl_usdt": -3.74,
+   "roe": -6.23
+  },
+  {
+   "slot": "2027-01-01 00시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "AVAXUSDT",
+   "name": "아발란체",
+   "side": "SHORT",
+   "entry": 5.481,
+   "entry_time": "2026-12-31T16:21:41Z",
+   "tp": 5.31149482,
+   "sl": 5.56575259,
+   "tp_pct": 3.09,
+   "sl_pct": 1.55,
+   "pick_entry": 5.497,
+   "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 49465.4
   }
  ]
 }
