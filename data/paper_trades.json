@@ -2021,6 +2021,24 @@
    "pick_entry": 0.4603,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
    "btc_price": 51232.7
+  },
+  {
+   "slot": "2026-12-31 15시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "BCHUSDT",
+   "name": "비트코인캐시",
+   "side": "LONG",
+   "entry": 192.71,
+   "entry_time": "2026-12-31T07:56:01Z",
+   "tp": 199.53336891,
+   "sl": 188.91700963,
+   "tp_pct": 3.54,
+   "sl_pct": 1.97,
+   "pick_entry": 192.05,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 51229.5
   }
  ]
 }
