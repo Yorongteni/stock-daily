@@ -1983,7 +1983,7 @@
   },
   {
    "slot": "2026-12-31 06시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "AAVEUSDT",
@@ -1997,7 +1997,30 @@
    "sl_pct": 2.14,
    "pick_entry": 95.71,
    "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
-   "btc_price": 49773.8
+   "btc_price": 49773.8,
+   "exit": 99.3070839,
+   "exit_time": "2026-12-31T00:30:00Z",
+   "held_h": 1.1,
+   "pnl_usdt": 6.18,
+   "roe": 10.3
+  },
+  {
+   "slot": "2026-12-31 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "LONG",
+   "entry": 0.4612,
+   "entry_time": "2026-12-31T01:01:02Z",
+   "tp": 0.47753187,
+   "sl": 0.4521824,
+   "tp_pct": 3.54,
+   "sl_pct": 1.96,
+   "pick_entry": 0.4603,
+   "btc_label": "4시간 상승 · 1시간 파동 상승 → 🟢 롱 신호만",
+   "btc_price": 51232.7
   }
  ]
 }
