@@ -4104,14 +4104,14 @@
  "2027-01-01": {
   "kospi": -1.16,
   "sp500": -0.9,
-  "headline": "금리 5.2%·반도체 규제, 1/4 코스피 보합권 출발",
+  "headline": "금리 5.2%·유가 급등, 1월 4일 재개장 앞 관망",
   "stance": "관망 (지금 비중 유지)",
   "allocation": {
    "kr_equity": 22,
    "us_equity": 28,
    "gold_commodities": 10,
-   "usd_cash": 18,
-   "krw_cash_bonds": 17,
+   "usd_cash": 20,
+   "krw_cash_bonds": 15,
    "alternatives": 5
   },
   "lists": {
@@ -4180,6 +4180,12 @@
     "stance": "관망 (지금 비중 유지)",
     "headline": "금리 5.2%·반도체 규제, 1/4 코스피 보합권 출발",
     "built_at": "2027-01-01 06:14"
+   },
+   "pm": {
+    "ai": true,
+    "stance": "관망 (지금 비중 유지)",
+    "headline": "금리 5.2%·유가 급등, 1월 4일 재개장 앞 관망",
+    "built_at": "2027-01-01 21:18"
    }
   }
  }
