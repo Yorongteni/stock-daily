@@ -2052,7 +2052,7 @@
   },
   {
    "slot": "2027-01-01 00시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "AVAXUSDT",
@@ -2066,7 +2066,12 @@
    "sl_pct": 1.55,
    "pick_entry": 5.497,
    "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49465.4
+   "btc_price": 49465.4,
+   "exit": 5.56575259,
+   "exit_time": "2027-01-01T09:00:00Z",
+   "held_h": 16.6,
+   "pnl_usdt": -2.98,
+   "roe": -4.97
   },
   {
    "slot": "2027-01-01 06시",
@@ -2103,6 +2108,24 @@
    "pick_entry": 3.7332e-06,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
    "btc_price": 49275.0
+  },
+  {
+   "slot": "2027-01-01 21시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "ENAUSDT",
+   "name": "에테나",
+   "side": "LONG",
+   "entry": 0.12857,
+   "entry_time": "2027-01-01T12:43:57Z",
+   "tp": 0.13312851,
+   "sl": 0.1262657,
+   "tp_pct": 3.55,
+   "sl_pct": 1.79,
+   "pick_entry": 0.12833,
+   "btc_label": "4시간 상승 · 1시간 파동 엇갈림 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
+   "btc_price": 49421.5
   }
  ]
 }
