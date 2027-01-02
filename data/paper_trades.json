@@ -2075,7 +2075,7 @@
   },
   {
    "slot": "2027-01-01 06시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "C",
    "symbol": "SUIUSDT",
@@ -2089,11 +2089,16 @@
    "sl_pct": 2.17,
    "pick_entry": 0.5519,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49567.8
+   "btc_price": 49567.8,
+   "exit": 0.54156304,
+   "exit_time": "2027-01-01T21:15:00Z",
+   "held_h": 22.6,
+   "pnl_usdt": -4.11,
+   "roe": -6.85
   },
   {
    "slot": "2027-01-01 12시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PEPEUSDT",
@@ -2107,7 +2112,12 @@
    "sl_pct": 1.81,
    "pick_entry": 3.7332e-06,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 49275.0
+   "btc_price": 49275.0,
+   "exit": 3.59e-06,
+   "exit_time": "2027-01-01T21:00:00Z",
+   "held_h": 17.2,
+   "pnl_usdt": 6.34,
+   "roe": 10.57
   },
   {
    "slot": "2027-01-01 21시",
@@ -2134,7 +2144,7 @@
   },
   {
    "slot": "2027-01-02 03시",
-   "status": "open",
+   "status": "WIN",
    "src": "try_pick",
    "grade": "C",
    "symbol": "PEPEUSDT",
@@ -2148,7 +2158,30 @@
    "sl_pct": 1.85,
    "pick_entry": 3.6533e-06,
    "btc_label": "4시간 상승 · 1시간 파동 하락 → ⚪ 쉬기 (1시간 방향 없음 또는 4시간과 충돌)",
-   "btc_price": 48923.9
+   "btc_price": 48923.9,
+   "exit": 3.52e-06,
+   "exit_time": "2027-01-01T22:30:00Z",
+   "held_h": 1.6,
+   "pnl_usdt": 5.98,
+   "roe": 9.97
+  },
+  {
+   "slot": "2027-01-02 09시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "B",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "LONG",
+   "entry": 0.4301,
+   "entry_time": "2027-01-02T01:58:31Z",
+   "tp": 0.44532032,
+   "sl": 0.42153227,
+   "tp_pct": 3.54,
+   "sl_pct": 1.99,
+   "pick_entry": 0.4267,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 47177.9
   }
  ]
 }

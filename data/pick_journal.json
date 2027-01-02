@@ -8084,8 +8084,14 @@
     "chg4h": 0.5533038427949464,
     "above_ema20_4h": true
    },
-   "status": "pending",
-   "filled_at": "2026-12-31T23:00:00+00:00"
+   "status": "done",
+   "filled_at": "2026-12-31T23:00:00+00:00",
+   "result": "LOSS",
+   "result_ko": "손절",
+   "exit": 0.5399,
+   "exit_at": "2027-01-01T21:00:00+00:00",
+   "move_pct": -2.17,
+   "roe3": -6.82
   },
   {
    "key": "PEPEUSDT|SHORT|3.7332e-06|3.6009e-06|3.8007e-06",
@@ -8265,6 +8271,64 @@
     "covering": false,
     "above_ema20_1h": false,
     "chg4h": -0.012021924730532874,
+    "above_ema20_4h": false
+   },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "FILUSDT|LONG|0.4267|0.4418|0.4182",
+   "symbol": "FILUSDT",
+   "name": "파일코인",
+   "side": "LONG",
+   "picked_at": "2027-01-02T01:57:50Z",
+   "valid_until": "2027-01-02T02:27:50Z",
+   "hold_hours": 24,
+   "entry": 0.4267,
+   "tp": 0.4418,
+   "sl": 0.4182,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "B",
+   "score": 0.661,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.4232,
+    "chg24": -6.743058616130455,
+    "chg4h": -5.175890656509068,
+    "rsi1h": 20.576958657002734,
+    "dist1h": -4.5694068087914985,
+    "oi_chg24": -6.169865948929598,
+    "vol_ratio": 2.198271272769495,
+    "funding": -0.01059205216489,
+    "range24": 9.593572778827983,
+    "hi24": 0.459,
+    "lo24": 0.4184
+   },
+   "btc": {
+    "rsi4h": 35.57487223997988,
+    "chg24": -4.974020251817777,
+    "above_ema20_4h": false
+   },
+   "bias": -1.0,
+   "engine": "try_B",
+   "cancel_level": 0.4239,
+   "sweep_score": null,
+   "btc_corr": null,
+   "btc_ctx": {
+    "price": 47177.9,
+    "chg24": -4.974020251817777,
+    "oi_chg24": -4.8902796620058915,
+    "oi_chg4h": -2.266242526591522,
+    "funding": -0.007107604468750001,
+    "ls_ratio": 2.36,
+    "trend4": 0,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -4.171000794476342,
     "above_ema20_4h": false
    },
    "status": "pending"
