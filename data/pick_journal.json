@@ -8389,6 +8389,64 @@
     "chg4h": -0.09558234983563807,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "ADAUSDT|SHORT|0.1184|0.1142|0.1205",
+   "symbol": "ADAUSDT",
+   "name": "에이다",
+   "side": "SHORT",
+   "picked_at": "2027-01-02T16:12:49Z",
+   "valid_until": "2027-01-02T16:42:49Z",
+   "hold_hours": 24,
+   "entry": 0.1184,
+   "tp": 0.1142,
+   "sl": 0.1205,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 3.802,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.1173,
+    "chg24": -9.21052631578948,
+    "chg4h": -0.25510204081632537,
+    "rsi1h": 29.129959055391993,
+    "dist1h": -2.1546653239137403,
+    "oi_chg24": -12.599943814130333,
+    "vol_ratio": 1.5001266954829129,
+    "funding": -0.04872495304275,
+    "range24": 12.787723785166227,
+    "hi24": 0.1304,
+    "lo24": 0.1154
+   },
+   "btc": {
+    "rsi4h": 35.006287086905445,
+    "chg24": -4.419178026366737,
+    "above_ema20_4h": false
+   },
+   "bias": -2.0,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.79,
+   "btc_ctx": {
+    "price": 46996.3,
+    "chg24": -4.419178026366737,
+    "oi_chg24": -8.969623138205684,
+    "oi_chg4h": -2.4269291564152473,
+    "funding": 0.0017453242883000001,
+    "ls_ratio": 2.37,
+    "trend4": -1,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.5263336471825824,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]
