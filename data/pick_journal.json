@@ -8331,6 +8331,64 @@
     "chg4h": -4.171000794476342,
     "above_ema20_4h": false
    },
+   "status": "done",
+   "result": "NO_FILL",
+   "result_ko": "미체결"
+  },
+  {
+   "key": "DOGEUSDT|SHORT|0.04388|0.04233|0.04473",
+   "symbol": "DOGEUSDT",
+   "name": "도지코인",
+   "side": "SHORT",
+   "picked_at": "2027-01-02T09:02:27Z",
+   "valid_until": "2027-01-02T09:32:27Z",
+   "hold_hours": 24,
+   "entry": 0.04388,
+   "tp": 0.04233,
+   "sl": 0.04473,
+   "be_trigger": null,
+   "be_price": null,
+   "grade": "C",
+   "score": 0.475,
+   "passed": null,
+   "aligned": null,
+   "missing": [],
+   "feats": {
+    "close": 0.04377,
+    "chg24": -5.464362850971909,
+    "chg4h": 0.04571428571429692,
+    "rsi1h": 31.569858986339653,
+    "dist1h": -1.678525170931755,
+    "oi_chg24": -3.383073538797865,
+    "vol_ratio": 0.5677339613162153,
+    "funding": 0.00862863168659,
+    "range24": 8.613205391820888,
+    "hi24": 0.04685,
+    "lo24": 0.04308
+   },
+   "btc": {
+    "rsi4h": 32.1997121876028,
+    "chg24": -4.93357749697158,
+    "above_ema20_4h": false
+   },
+   "bias": -1.0,
+   "engine": "try_C",
+   "cancel_level": null,
+   "sweep_score": null,
+   "btc_corr": 0.9,
+   "btc_ctx": {
+    "price": 46939.6,
+    "chg24": -4.93357749697158,
+    "oi_chg24": -7.546646275300917,
+    "oi_chg4h": 0.6440303368320022,
+    "funding": 0.00588354116666,
+    "ls_ratio": 2.33,
+    "trend4": 0,
+    "covering": false,
+    "above_ema20_1h": false,
+    "chg4h": -0.09558234983563807,
+    "above_ema20_4h": false
+   },
    "status": "pending"
   }
  ]

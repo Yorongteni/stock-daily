@@ -2167,7 +2167,7 @@
   },
   {
    "slot": "2027-01-02 09시",
-   "status": "open",
+   "status": "LOSS",
    "src": "try_pick",
    "grade": "B",
    "symbol": "FILUSDT",
@@ -2181,7 +2181,30 @@
    "sl_pct": 1.99,
    "pick_entry": 0.4267,
    "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
-   "btc_price": 47177.9
+   "btc_price": 47177.9,
+   "exit": 0.42153227,
+   "exit_time": "2027-01-02T07:45:00Z",
+   "held_h": 5.8,
+   "pnl_usdt": -3.78,
+   "roe": -6.31
+  },
+  {
+   "slot": "2027-01-02 18시",
+   "status": "open",
+   "src": "try_pick",
+   "grade": "C",
+   "symbol": "DOGEUSDT",
+   "name": "도지코인",
+   "side": "SHORT",
+   "entry": 0.04379,
+   "entry_time": "2027-01-02T09:03:00Z",
+   "tp": 0.04224318,
+   "sl": 0.04463826,
+   "tp_pct": 3.53,
+   "sl_pct": 1.94,
+   "pick_entry": 0.04388,
+   "btc_label": "4시간 엇갈림 · 1시간 파동 하락 → 🔴 숏 신호만",
+   "btc_price": 46939.6
   }
  ]
 }
